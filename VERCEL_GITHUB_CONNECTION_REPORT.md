@@ -1,0 +1,40 @@
+# Vercel ↔ GitHub Connection Report
+
+**Date:** 2026-12-05
+**Project (existing, not recreated):** `biophilic-studio` · `prj_lLXoZtPxF0CnUvFCSkN3thjwJJg7` · team `team_3A4nkkZEPYDdUBmhr4YJ7W2M`
+**Repo:** `Omnidel-ai/biophilic-studio` (default branch `main`)
+**Status:** OWNER ACTION REQUIRED — **NOT CONNECTED** (verified, not assumed)
+
+## Evidence that Git auto-deploy is NOT live
+
+| Check | Result |
+|---|---|
+| PR #2 (CI-only change) opened against `main` | GitHub commit statuses: **0**; check-runs: only the GitHub Actions job. **No Vercel preview check/comment.** |
+| PR #2 merged to `main` (`9d58e37`) | Vercel deployment list unchanged: newest is still `dpl_4GW5166VM1YUM8dziZPXB1Bvu77S` (from `3e34502`). **No production deploy triggered by the merge.** |
+| GitHub deployments API for the repo | `0` deployments |
+| `dpl_4GW5…` metadata | Carries `githubCommitSha`/`githubRepo` — this is git metadata attached by a **CLI deploy from a local checkout**, not a Git-integration build |
+| Vercel project domains | Includes `biophilic-studio-git-main-…` alias (created by an earlier deploy), not proof of an active link |
+
+## Why the agent could not complete the link
+
+- The Vercel MCP (`user-vercel`) exposes `create_git_project` (creates a **new** project — forbidden here), `update_project` (no Git-repository link field in its schema) and read tools. **There is no "connect repository to existing project" operation.**
+- Local Vercel CLI (`59.11.2`) is not authenticated (`vercel whoami` → "Not authorized"); `vercel git connect` needs it.
+- GitHub side: the token has `push` but not `admin` on the repo and no `admin:org` scope, so the Vercel GitHub App installation on `Omnidel-ai` could not be inspected or granted.
+- No new Vercel project was created. Production was not touched.
+
+## Exact owner steps (≈2 minutes)
+
+1. Vercel → team **asitsarkar-5954's projects** → `biophilic-studio` → **Settings → Git → Connect Git Repository** → GitHub → `Omnidel-ai/biophilic-studio`.
+   If `Omnidel-ai` is not listed: GitHub → Org settings → Installed GitHub Apps → Vercel → grant access to `biophilic-studio` (org owner needed).
+2. Settings → Git: **Production Branch = `main`**; leave "Preview deployments" enabled for all other branches.
+3. Settings → Deployment Protection: leave Vercel Authentication **off** for production (currently off) so the public site stays indexable.
+4. Verify: open a trivial PR (docs-only) → expect a Vercel bot comment with a preview URL within ~1 min; merge → expect a new **Production** deployment tied to the merge SHA.
+5. Optional after linking: add the Vercel preview check to branch protection (see below).
+
+## Branch protection
+
+Attempted `PUT /branches/main/protection` with required check **"SEO, assets, links, secrets"** → **404** (token lacks repo admin). OWNER ACTION: Settings → Branches → add rule for `main`: require PR, require status check `SEO, assets, links, secrets`, block force pushes. The check name exists and passed on PR #2.
+
+## Rollback reference
+
+Prior production: `dpl_2ARkFvd25JQTbGUMn6zMgPzejzeF`. Current: `dpl_4GW5166VM1YUM8dziZPXB1Bvu77S`.

@@ -57,3 +57,35 @@ Podcast Studio New Town Kolkata · Podcast Studio in New Town · Podcast Studio 
 3. Submit BookMyPodcastStudio (free) if eligible  
 
 **Reminder:** GSC position ≠ Maps pack position.
+
+---
+
+## Rank monitoring scorecard (manual — no fabricated positions) · added 2026-12-05
+
+**Baseline observations 2026-12-05:** all 5 public URLs return 200; **0** measured rankings; **0** Maps positions; GSC and GBP not accessible to the agent.
+
+### Manual check protocol (monthly, same device/location, signed-out/incognito, city = Kolkata, pin = Downtown Mall)
+
+| Query | Organic position (blank until observed) | Maps/Local Pack position | Our URL shown | Date / checker |
+|---|---|---|---|---|
+| podcast studio new town kolkata | — | — | | |
+| podcast studio in new town | — | — | | |
+| podcast studio near me (from New Town) | — | — | | |
+| podcast recording studio kolkata | — | — | | |
+| video podcast studio kolkata | — | — | | |
+| podcast studio rental new town | — | — | | |
+| biophilic studio kolkata (brand) | — | — | | |
+
+Record "not in top 20" rather than guessing. GSC average position ≠ Maps pack position; log both separately.
+
+### KPI table (fill from real tools only)
+
+| KPI | Source | Dec baseline | Target by day 90 (goal, not forecast) |
+|---|---|---|---|
+| Indexed URLs (of 3) | GSC Pages | _owner_ | 3 |
+| Impressions / clicks (landing) | GSC | _owner_ | upward trend |
+| GBP calls / directions / website clicks | GBP Insights | n/a (no profile) | tracked monthly |
+| Genuine Google reviews | GBP | 0 public | ≥10 genuine |
+| WhatsApp + call + form enquiries | Ops log | _owner_ | tracked |
+| Confirmed bookings | Ops log | _owner_ | tracked |
+| Referring domains (vatika.ai, BMPS) | GSC Links | 0 confirmed | 2 |
