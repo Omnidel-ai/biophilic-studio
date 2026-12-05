@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+# Production host only — do not treat preview deployments as canonical
 Sitemap: https://biophilic-studio.vercel.app/sitemap.xml

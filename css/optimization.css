@@ -1,0 +1,110 @@
+/* Local SEO / booking / maps / sticky CTA enhancements */
+
+.sticky-cta {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  display: none;
+  gap: 8px;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+  background: rgba(12, 31, 22, 0.94);
+  border-top: 1px solid rgba(201, 166, 90, 0.35);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.sticky-cta__btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 8px;
+  border-radius: 3px;
+  border: 1px solid rgba(201, 166, 90, 0.4);
+  color: #f3efe6;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  background: rgba(22, 53, 40, 0.85);
+}
+
+.sticky-cta__btn--primary {
+  background: linear-gradient(135deg, #c9a65a, #b8863a);
+  color: #0c1f16;
+  border-color: transparent;
+}
+
+@media (max-width: 767px) {
+  .sticky-cta {
+    display: flex;
+  }
+
+  body {
+    padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+.map-embed-shell {
+  min-height: 280px;
+  box-shadow: 0 18px 40px -28px rgba(0, 0, 0, 0.55);
+}
+
+.promo-video-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .promo-video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.promo-video-card {
+  margin: 0;
+  border: 1px solid rgba(201, 166, 90, 0.28);
+  border-radius: 4px;
+  overflow: hidden;
+  background: rgba(12, 31, 22, 0.55);
+}
+
+.promo-video-card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+
+.promo-video-card figcaption {
+  padding: 0.75rem 1rem 1rem;
+  font-size: 0.9rem;
+  color: rgba(243, 239, 230, 0.78);
+}
+
+html[data-lang="bn"] body,
+html[lang="bn"] body {
+  font-family: "Noto Sans Bengali", "DM Sans", system-ui, sans-serif;
+}
+
+html[data-lang="bn"] .lede,
+html[data-lang="bn"] .hero-support,
+html[lang="bn"] .lede,
+html[lang="bn"] .hero-support {
+  line-height: var(--line-bn, 1.8);
+}
+
+/* Keep sticky CTAs from covering focus rings on last section */
+#contact .panel {
+  scroll-margin-bottom: 96px;
+}
+
+#find-us,
+#podcast,
+#contact {
+  scroll-margin-top: 88px;
+}
