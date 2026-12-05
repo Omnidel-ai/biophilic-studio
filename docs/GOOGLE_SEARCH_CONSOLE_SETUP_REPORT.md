@@ -38,3 +38,9 @@ Headless browser → `https://search.google.com/search-console` redirected to th
 ## What changes the first-week data
 
 Fixed in this pass: home title/description de-duplicated vs the landing page (they both targeted the exact phrase "Podcast Studio in New Town Kolkata" — keyword cannibalisation) and descriptions trimmed to ≤155 characters.
+
+---
+
+## Addendum — 2026-12-05 (final execution pass)
+
+Browser check: `search.google.com/search-console` shows the signed-out landing page — no Google session available. **Property not created, not verified, sitemap not submitted, no URLs inspected.** Nothing is claimed indexed. Next: owner adds URL-prefix property `https://biophilic-studio.vercel.app/` and sends the HTML-file name/content (or meta tag); it ships via a small feature-branch PR (+ prod deploy), then submit `/sitemap.xml` and inspect `/`, `/podcast-studio-new-town`, `/guides/prepare-first-podcast-recording`.

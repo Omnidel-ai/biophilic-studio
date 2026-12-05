@@ -47,3 +47,9 @@ Local static server + headless browser (CDP), 2026-12-05:
 ## Reporting rule
 
 Weekly: sessions by channel (organic / direct / referral `vatika.ai` / BookMyPodcastStudio), `generate_lead` by `lead_method` and landing page, cross-checked against Operations' WhatsApp/phone log (GA4 under-counts blocked users). No metric is reported until the ID is live.
+
+---
+
+## Addendum — 2026-12-05 (final execution pass)
+
+No Google session → no real `G-…` ID obtained; `ga4MeasurementId` stays `''` (verified live: `business-config.js` on `dpl_Dtb27…`). `generate_lead` code is live and inert. DebugView cannot be tested without an ID. Hours removal (PR #6) did not touch analytics. Consent default remains an owner/legal decision (`analyticsStorageDefault`).

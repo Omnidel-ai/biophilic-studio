@@ -54,3 +54,17 @@ Prior production: `dpl_2ARkFvd25JQTbGUMn6zMgPzejzeF`. Current: `dpl_4GW5166VM1YU
 ### Production deploy method used instead (no link required)
 
 `create_deployment` with `gitSource {type:"github", org:"Omnidel-ai", repo:"biophilic-studio", ref:"main", sha:<merge sha>}` on the **existing** project — builds exactly the merged commit and attaches git metadata (see the final report for the resulting `dpl_…`). Rollback = `request_rollback` / promote `dpl_4GW5166VM1YUM8dziZPXB1Bvu77S` (or the earlier `dpl_2ARkFvd25JQTbGUMn6zMgPzejzeF`).
+
+---
+
+## Addendum — 2026-12-05 (final execution pass): re-verified, still NOT connected
+
+| Check | Result |
+|---|---|
+| PR #6 (`fix/remove-unverified-studio-hours`) | Checks: only GitHub Actions `SEO, assets, links, secrets`. **No Vercel preview check or comment.** |
+| Merge of PR #6 → `main@59e2cbf` | Deployment list unchanged after the merge (newest still `dpl_4h3ZFZ…`); **no auto-deploy** |
+| `get_git_deployment_context` | `biophilic-studio` still has no `link`; team `asitsarkar-5954` (hobby) lists only `krishan-bir-chaudhary` as Git-linked |
+| `vercel whoami` | "Not authorized" (CLI not logged in; project owner is `asitsarkar-5954`) |
+| Method for this release | `create_deployment` (existing project, `gitSource` = merge SHA) → **`dpl_Dtb27PrLSj2t7VSdQRMXDvje6MSk`**, READY, `aliasError: null`. **Manual deploy ≠ Git auto-deploy.** |
+
+Preview + production auto-deploy tests therefore **could not be run**. The owner steps above are unchanged and still ≈2 minutes. No new project was created.
