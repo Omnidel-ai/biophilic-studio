@@ -91,3 +91,15 @@ Proof steps to run **after** linking (cannot be run before): (1) open a docs-onl
 Owner approved the official `vercel.com/oauth/device` login as `asitsarkar-5954`. Then `vercel git connect https://github.com/Omnidel-ai/biophilic-studio --scope asitsarkar-5954s-projects --yes` (existing project `prj_lLXoZtPxF0CnUvFCSkN3thjwJJg7`) → output "Connecting GitHub repository … **Connected**". No new project, no domain/team change. The preview + production auto-deploy proof is recorded in the final report (PR for this docs pass → preview; merge → production).
 
 
+
+### Vercel Git proof — PRODUCTION (2026-12-05 ~15:08 IST) ✅ A COMPLETE
+
+| Proof | Evidence |
+|---|---|
+| Preview from a PR | PR #8 head `484a9a4` → **`dpl_7Tunm34d9a2o6WPcCqzsn1u6TYws`**, `target:null` (preview), READY, `githubCommitRef: docs/master-execution-pass-2`; later push `f6e68d3` → `dpl_DtwCskKFVznDZVoTXZdTLxYwasQ6` (preview). PR checks: `Vercel`=pass, `Vercel Preview Comments`=pass, bot comment present |
+| Production from a `main` merge | Merge of PR #8 → `main@132920d5f0e57d505ebca8b90e1c1161745ae5eb` → **`dpl_278TZvrQXFBkec85cbMHSKfUmkZv`**, **`source: "git"`**, `target: production`, READY in ~3 s of build, `aliasError:null`, aliases `biophilic-studio.vercel.app` + `…-asitsarkar-5954s-projects.vercel.app` + `…-git-main-…vercel.app`. Not a CLI/MCP deploy — the first deployment on this project with `source:git` |
+| Settings | production branch `main`, previews on (default for a Git-linked project; a non-`main` branch produced a preview, `main` produced production) |
+| Live after | `biophilic-studio.vercel.app` `/`, `/podcast-studio-new-town`, `/sitemap.xml` → 200 |
+| Rollback | promote `dpl_Dtb27PrLSj2t7VSdQRMXDvje6MSk` (prior prod, `59e2cbf`) |
+
+Note: `f6e68d3` (reconciliation docs) was pushed to the PR branch seconds **after** PR #8 had already been merged, so it was not in `main`; it is carried by this follow-up PR (#9). Production deploys from `main` are now automatic — each merged PR creates one.
