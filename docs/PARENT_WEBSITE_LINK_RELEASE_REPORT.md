@@ -77,7 +77,7 @@ Backlink on vatika.ai: **not live** (home page `biophilic-studio` count = 0 as o
 
 So the dirty folder == live + PR #5. No undeployed WIP is hiding in it (the earlier worry about `app/pay` edited after the last deploy is closed: the rendered `/pay` matches prod).
 
-### Deploy — BLOCKED on one owner approval (CLI)
+### Deploy — (historical: was blocked on one owner approval; see "Deployed" below)
 
 `vercel whoami` → *Not authorized*. `vercel login` was started and is waiting on the official device screen:
 
@@ -93,7 +93,7 @@ vercel deploy --prod
 
 (The agent did **not** use the MCP `create_deployment` for this: it can only build from Git, which would drop the untracked `/pay`, and it is not the established CLI-upload flow.)
 
-### Post-deploy verification (run after the deploy; not yet run)
+### Post-deploy verification commands (executed — results under "Deployed")
 
 ```powershell
 $h=(Invoke-WebRequest https://www.vatika.ai/ -UseBasicParsing).Content
@@ -108,6 +108,13 @@ Rollback (instant): promote `dpl_BXYempFXxMQkpxwnKKbGywwPsVTt`. Backlink stays *
 
 `vercel whoami` → `asitsarkar-5954`; `vercel deploy --prod --scope ram-badrinathans-projects --yes` from `karmyog-vatika-nine-live` (existing project `prj_8mlQLMrzdKamtYSSYyHyz3q4Gjkk`, no new project, `master` not touched) → **`dpl_HtuXcswSGbBJBVa9jgRAedxQNFng`**, target production, ● Ready, aliases `vatika.ai` + `www.vatika.ai`.
 
-Post-deploy checks (live): `/` 200 · `/privacy-policy` 200 · `/terms-of-use` 200 · `/pay` 200 · home HTML contains `biophilic-studio.vercel.app/podcast-studio-new-town` (True) · target URL 200. There is no `/contact` route — contact is the `#contact` section on `/`. Note: the click-through was verified at the anchor/href + target-200 level, not with a real mouse click in a browser.
+Post-deploy checks (live): `/` 200 · `/privacy-policy` 200 · `/terms-of-use` 200 · `/pay` 200 · home HTML contains `biophilic-studio.vercel.app/podcast-studio-new-town` (True) · target URL 200. There is no `/contact` route — contact is the `#contact` section on `/`. 
 
 Caveat: the working copy is still **uncommitted** (the `/pay` + address/UPI work and the merged PR #5 sit as local changes on `fix-nine-legal-nav`). Production now matches the folder, but git does not contain `/pay`; **commit it on its own branch** (backup: `_backups\karmyog-vatika-nine-live-20261205-145759`, `git stash@{0}`) before anyone deploys from Git, or `/pay` will vanish again.
+
+
+### Reconciliation + real click-test (added 2026-12-05 ~15:10 IST)
+
+- **Two identical production deploys exist** (both from the same working copy, 14 s apart, both CLI, both READY): `dpl_553Qpb34G4vmmmNwaSAB2Hf7onVm` (created from the first, interrupted shell session) and **`dpl_HtuXcswSGbBJBVa9jgRAedxQNFng`**. `dpl_HtuXc…` was created last and holds the production aliases (`vatika.ai`, `www.vatika.ai`, `karmyog-vatika-nine-gamma.vercel.app`, `…-ram-badrinathans-projects.vercel.app`; `aliasError:null`). `dpl_553Qp…` is a superseded duplicate of the same source — harmless, not rolled back. The unintended duplicate is noted rather than hidden.
+- The git-triggered **preview** `dpl_8Ud4hT6hph358fdH8vh1V1BKrsXw` (`650d0cc`) has **no `/pay`** — it must never be promoted to production.
+- **Real browser click-test PASSED:** opened `https://www.vatika.ai/#contact` → clicked "Book the Biophilic Studio podcast room" (a.font-semibold in the head-office card) → browser navigated to **`https://biophilic-studio.vercel.app/podcast-studio-new-town`**. Backlink **LIVE**.

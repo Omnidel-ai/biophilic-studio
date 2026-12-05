@@ -90,3 +90,7 @@ gh api repos/Omnidel-ai/biophilic-studio/branches/main --jq .protected
 
 Then test: branch → deliberately broken sitemap `<loc>` → PR check red → Merge blocked → revert → green → merge. Also `git push origin main` directly must be rejected. Until the rule exists the discipline is procedural (PRs #1–#7 all went branch → green CI → merge).
 
+
+### Retry after owner "done" (2026-12-05 ~15:10 IST)
+
+`gh api -X POST repos/Omnidel-ai/biophilic-studio/rulesets --input docs/ops/main-ruleset.json` → **404 Not Found**. `gh auth status`: `asitsarkar-crypto`, scopes `repo, read:org, gist, delete_repo`; `permissions.admin:false`; org role `member`. The browser is signed out of GitHub (`/settings/rules/new` → public 404 with "Sign in"). The owner's "done" covered Vercel; **GitHub admin was not granted**, so no rule exists and no protection test could honestly be run. Next: an org owner/repo admin runs the 3 commands above, or signs `gh` in as admin so the agent can apply + test.
