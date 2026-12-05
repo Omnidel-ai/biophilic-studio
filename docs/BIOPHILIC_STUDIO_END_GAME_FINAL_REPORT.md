@@ -182,3 +182,14 @@ GitHub write ✔ / admin ✘ · Vercel project ✔ (MCP) / CLI ✘ (wrong accoun
 2. Google: GBP claim + entrance photos; GSC URL-prefix + verification file name/content; GA4 `G-…` ID.
 3. Register at BookMyPodcastStudio with `connect@ky21c.org`.
 4. Ops: opening hours (written). 5. Commit the parent's `/pay` work to a branch.
+
+### Vercel Git proof — preview (2026-12-05 ~15:08 IST)
+
+PR #8 (`docs/master-execution-pass-2`, https://github.com/Omnidel-ai/biophilic-studio/pull/8) received, within a minute of opening: status check **`Vercel` = SUCCESS** (https://vercel.com/asitsarkar-5954s-projects/biophilic-studio/7Tunm34d9a2o6WPcCqzsn1u6TYws), **`Vercel Preview Comments` = SUCCESS**, the Vercel bot comment, and the CI check **`SEO, assets, links, secrets` = SUCCESS** (run `47505202849`). Before the connect, PRs #6/#7 had **no** Vercel check at all → the integration is working. Production auto-deploy proof: recorded below after merge.
+
+### Parent click-test + reconciliation (supersedes the "href-level only" wording above)
+
+Real browser click on www.vatika.ai `#contact` → "Book the Biophilic Studio podcast room" → landed on `https://biophilic-studio.vercel.app/podcast-studio-new-town`. Two identical CLI production deploys exist (`dpl_553Qpb34…` superseded duplicate; **`dpl_HtuXcswS…` holds the aliases**) — details in `PARENT_WEBSITE_LINK_RELEASE_REPORT.md`.
+
+### Branch protection retry
+Still **404 / admin:false** after the owner's "done" (Vercel was approved, GitHub admin was not). `docs/ops/main-ruleset.json` is ready; apply with the 3 commands in `GITHUB_BRANCH_PROTECTION_REPORT.md`.
