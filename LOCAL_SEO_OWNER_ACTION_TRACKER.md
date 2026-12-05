@@ -6,7 +6,7 @@
 
 | # | Task | Status | Next action | Owner | Access needed | Evidence needed | Cost | Blocks prod site? | Blocks Maps visibility? |
 |---|------|--------|-------------|-------|---------------|-----------------|------|-------------------|-------------------------|
-| 1 | Approve Vercel team MCP grant (optional; Git deploy still works) | OWNER ACTION REQUIRED | Open consent / login as project owner | Founder / DevOps | Vercel team `team_3A4nkkZEPYDdUBmhr4YJ7W2M` | Deployment Ready ID | 0 | No | No |
+| 1 | Link GitHub repo in Vercel for auto-deploy on `main` | OWNER ACTION REQUIRED | Project settings → Git → Omnidel-ai/biophilic-studio | DevOps | Vercel project admin | Auto deploy on push | 0 | No | No |
 | 2 | Confirm F-127 entrance / signage vs Shop 127 | OWNER ACTION REQUIRED | Site visit + photos | Operations | Physical access | Photos of unit + sign | 0 | No | Yes |
 | 3 | Obtain verified Place ID | BLOCKED | After pin confirmed, update `business-config.js` | Ops + Dev | Google Maps / Business | Place ID string | 0 | No | Yes |
 | 4 | GBP strategy A vs B | OWNER ACTION REQUIRED | Check eligibility; no duplicates | Ops + Founder | Google Business account | Live profile URL | 0 | No | Yes |
@@ -25,5 +25,6 @@
 |------|--------|
 | Code + SEO pages | COMPLETED (pre-commit) |
 | Validators 25/25 | COMPLETED |
-| Commit / push / PR / merge | IN PROGRESS |
-| Production smoke test | PENDING post-merge |
+| Commit / push / PR / merge | COMPLETED (`860d1ce` → PR #1 → `3e34502`) |
+| Production deploy | COMPLETED (`dpl_4GW5166VM1YUM8dziZPXB1Bvu77S`) |
+| Production smoke test | COMPLETED |

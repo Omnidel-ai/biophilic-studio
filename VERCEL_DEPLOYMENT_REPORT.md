@@ -1,31 +1,33 @@
 # Vercel Deployment Report — Biophilic Studio
 
 **Date:** 2026-12-05  
-**Project name:** `biophilic-studio`  
-**Project ID:** `prj_lLXoZtPxF0CnUvFCSkN3thjwJJg7`  
-**Team / org ID:** `team_3A4nkkZEPYDdUBmhr4YJ7W2M`  
-**Production URL:** https://biophilic-studio.vercel.app/  
-**Production branch:** `main`
+**Project:** `biophilic-studio` (`prj_lLXoZtPxF0CnUvFCSkN3thjwJJg7`)  
+**Team:** `team_3A4nkkZEPYDdUBmhr4YJ7W2M`  
+**Production URL:** https://biophilic-studio.vercel.app/
 
-## Pre-release production observation
+## Pre-release production (recorded before release)
 
-- Homepage HTTP **200**
-- Pre-release `sitemap.xml` contained **homepage only** (expected before merge)
-- Local `.vercel/project.json` confirms project linkage
+| Field | Value |
+|-------|-------|
+| Deployment ID | `dpl_2ARkFvd25JQTbGUMn6zMgPzejzeF` |
+| State | READY |
+| Main commit served | `6e0fb68` (homepage-only sitemap) |
 
-## Access status
+## Release production
 
-| Action | Status |
-|--------|--------|
-| Read public production URL | COMPLETED |
-| Local project link discovery | COMPLETED |
-| Vercel MCP team grant for production org | OWNER ACTION REQUIRED (consent link issued) |
-| Record prior production deployment ID via API | BLOCKED until team grant |
-| Preview deploy via GitHub PR | Pending PR |
-| Production deploy after merge | Via existing Git integration (do not create new project) |
+| Field | Value |
+|-------|-------|
+| Deployment ID | `dpl_4GW5166VM1YUM8dziZPXB1Bvu77S` |
+| State | READY |
+| Git SHA | `3e34502fe383d0dee65ca3144fe7480a255aa18d` |
+| Ref | `main` |
+| Org/repo | `Omnidel-ai/biophilic-studio` |
+| Inspector | https://vercel.com/asitsarkar-5954s-projects/biophilic-studio/4GW5166VM1YUM8dziZPXB1Bvu77S |
 
-## Rules followed
+## Rollback
 
-- No new Vercel project
-- No unnecessary duplicate production deploy
-- Rollback path: promote previous Ready deployment if merge introduces regression
+Promote `dpl_2ARkFvd25JQTbGUMn6zMgPzejzeF` in Vercel if a regression is confirmed.
+
+## Note
+
+Link GitHub repo in Vercel project settings so future `main` merges auto-deploy without API trigger.

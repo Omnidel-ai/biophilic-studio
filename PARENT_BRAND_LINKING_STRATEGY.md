@@ -3,6 +3,8 @@
 **Date:** 2026-12-05  
 **Status:** OWNER ACTION REQUIRED — do not edit vatika.ai without separate authorization.
 
+**Live audit (2026-12-05):** https://www.vatika.ai/ lists **F-127, Block-C, Downtown Mall** in the contact section and links `newtown.vatika.ai`, but has **no contextual link** to Biophilic Studio / podcast studio yet. Recommended anchor: *Podcast Studio in New Town, Kolkata* → `https://biophilic-studio.vercel.app/podcast-studio-new-town` (clean URL matches Vercel redirects).
+
 ## Relationship chain
 
 ```

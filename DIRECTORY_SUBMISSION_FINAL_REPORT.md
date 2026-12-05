@@ -1,31 +1,25 @@
 # Directory Submission — Final Report
 
 **Date:** 2026-12-05  
-**Status:** PARTIALLY COMPLETED (preparation only)
+**Status:** PARTIALLY COMPLETED
 
-## BookMyPodcastStudio (Kolkata)
+## BookMyPodcastStudio (observed)
 
-- Directory URL: https://www.bookmypodcaststudio.com/podcast-studios/kolkata
-- Submission package prepared in `DIRECTORY_SUBMISSION_CONTENT.md`
-- Free listing investigation: treat as free-only; no paid purchase without approval
-- **Live listing:** NOT submitted — requires authorized account / photos / approval workflow
+- URL: https://www.bookmypodcaststudio.com/podcast-studios/kolkata
+- Page title/metadata: **23 podcast studios** listed for Kolkata; rates from **₹1,000/hr** (directory copy, not Biophilic pricing).
+- Indexable public directory (`index, follow`).
+- **Biophilic Studio:** NOT listed (not observed on page fetch).
+- **Submission:** OWNER ACTION REQUIRED — authorized account, photos, approval workflow; do not purchase paid tiers without approval.
 
-| Field | Value to use |
-|-------|----------------|
+## Prepared NAP (for submission)
+
+| Field | Value |
+|-------|-------|
 | Name | Biophilic Studio |
-| Area | New Town, Kolkata |
-| Address | F-127, First Floor, Downtown Mall (Block-C)… |
-| Phone | +91 91239 87344 (booking) |
-| Website | https://biophilic-studio.vercel.app/podcast-studio-new-town.html |
+| Address | F-127, First Floor, Downtown Mall (Block-C), Uniworld City Commercial Complex, New Town, Kolkata 700156 |
+| Booking phone | +91 91239 87344 |
+| Landing | https://biophilic-studio.vercel.app/podcast-studio-new-town |
 
 ## Other citations
 
-See `LOCAL_CITATION_MASTER_LIST.md`. Submit only relevant free platforms with accurate NAP. No spam directories. No fabricated published listings.
-
-## Status summary
-
-| Directory | Status |
-|-----------|--------|
-| BookMyPodcastStudio | OWNER ACTION REQUIRED |
-| Other free relevant directories | OWNER ACTION REQUIRED / tracked |
-| Paid placements | NOT APPLICABLE without approval |
+Tracked in `LOCAL_CITATION_MASTER_LIST.md` — no fabricated live listings.

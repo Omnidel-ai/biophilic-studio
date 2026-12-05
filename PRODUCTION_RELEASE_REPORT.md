@@ -1,45 +1,44 @@
 # Production Release Report — Biophilic Studio
 
 **Date:** 2026-12-05  
-**Branch:** `feat/biophilic-studio-complete-optimization`  
-**Base:** `main`  
 **Production URL:** https://biophilic-studio.vercel.app/
 
-## Pre-release baseline
+## Git
 
 | Item | Value |
 |------|-------|
-| Pre-release HEAD | `6e0fb680a601941ab3f39cafe77a0d80bb4a5fcb` |
-| Pre-release sitemap | Homepage only |
-| Vercel project | `biophilic-studio` (`prj_lLXoZtPxF0CnUvFCSkN3thjwJJg7`) |
-| Vercel org | `team_3A4nkkZEPYDdUBmhr4YJ7W2M` |
-| Validators | **25/25 PASS** |
-| Asset review | Clean (`secretHits: []`) |
+| Feature commit | `860d1cefa…` — `feat: complete biophilic studio local SEO optimization` |
+| Merge commit (main) | `3e34502fe383d0dee65ca3144fe7480a255aa18d` |
+| Pre-release main | `6e0fb680a601941ab3f39cafe77a0d80bb4a5fcb` |
+| PR | https://github.com/Omnidel-ai/biophilic-studio/pull/1 — **MERGED** |
+| Branch protection | None configured (404) |
+| CI checks on PR | None reported |
 
-## Release scope
+## Vercel
 
-- Booking phone `+91 91239 87344` / `tel:+919123987344` / WhatsApp `wa.me/919123987344`
-- Public address: F-127, First Floor, Downtown Mall (Block-C), Uniworld City Commercial Complex, New Town, Kolkata 700156
-- Podcast landing: `/podcast-studio-new-town.html`
-- Guide: `/guides/prepare-first-podcast-recording.html`
-- Sitemap + robots + JSON-LD + EN/BN consistency
-- Business config single source (`js/business-config.js`)
-- Local SEO documentation + owner action tracker
+| Item | Value |
+|------|-------|
+| Project | `biophilic-studio` (`prj_lLXoZtPxF0CnUvFCSkN3thjwJJg7`) |
+| Team | `team_3A4nkkZEPYDdUBmhr4YJ7W2M` |
+| **Pre-release production ID** | `dpl_2ARkFvd25JQTbGUMn6zMgPzejzeF` (READY) |
+| **Release production ID** | `dpl_4GW5166VM1YUM8dziZPXB1Bvu77S` (READY, alias `biophilic-studio.vercel.app`) |
+| Git auto-deploy on merge | Did not run before manual production deploy (project Git link not in MCP catalog); deploy triggered via API from `main` @ merge SHA |
 
-## Safety notes
+## Validation (local, post-merge)
 
-- Exact studio Place ID / pin: **pending Operations verification** (mall-level directions labelled temporary)
-- GBP: **owner action** — eligibility + verification not bypassed
-- No secrets committed; `release-evidence/` gitignored
-- Vercel team API access for production project requires owner grant if MCP scope is incomplete
+- `node scripts/validate-seo.mjs` — **25/25 PASS**
+- `node scripts/review-assets.mjs` — clean, `secretHits: []`
 
-## Post-merge verification checklist
+## Production smoke (post-deploy)
 
-- [ ] Production deployment Ready for merge commit
-- [ ] Homepage + podcast landing + guide HTTP 200
-- [ ] Sitemap lists all three URLs
-- [ ] Booking tel/WhatsApp correct on homepage + landing
-- [ ] EN/BN toggle works
-- [ ] Google Form loads
-- [ ] Maps directions open (mall-level, labelled)
-- [ ] No console errors / missing assets
+| URL | Result |
+|-----|--------|
+| `/` | 200 — booking phone present |
+| `/podcast-studio-new-town` | 200 — F-127, tel/WhatsApp correct |
+| `/guides/prepare-first-podcast-recording` | 200 (clean URL; `.html` → 308 to clean) |
+| `/sitemap.xml` | 200 — 3 URLs (home, podcast, guide) |
+| `/robots.txt` | 200 |
+
+## Remaining owner actions
+
+GBP verification, exact Place ID, BookMyPodcastStudio submission, parent link on vatika.ai (separate repo), GSC, GA4 — see `LOCAL_SEO_OWNER_ACTION_TRACKER.md`.

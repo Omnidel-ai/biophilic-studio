@@ -1,31 +1,19 @@
 # GitHub Pull Request Report — Biophilic Studio
 
 **Date:** 2026-12-05  
-**Repository:** https://github.com/Omnidel-ai/biophilic-studio  
+**URL:** https://github.com/Omnidel-ai/biophilic-studio/pull/1  
+**Title:** Complete Biophilic Studio SEO, Podcast Landing Page and Booking Optimization  
 **Base:** `main`  
-**Compare:** `feat/biophilic-studio-complete-optimization`  
-**Title:** Complete Biophilic Studio SEO, Podcast Landing Page and Booking Optimization
+**Head:** `feat/biophilic-studio-complete-optimization`  
+**State:** **MERGED** (2026-12-05T07:30:09Z)  
+**Merge commit:** `3e34502fe383d0dee65ca3144fe7480a255aa18d`  
+**Feature commit:** `860d1ce` (squash/merge via GitHub merge commit)
 
-## Intended PR contents
+## Checks
 
-- Technical SEO (canonical, sitemap, robots, metadata, JSON-LD, FAQ schema)
-- Local SEO landing page + preparation guide
-- Booking phone update to +91 91239 87344
-- F-127 / Block-C address reconciliation
-- Bengali translation alignment
-- Google Maps mall-level directions (exact pin pending)
-- Business configuration single source
-- Validators + Phase 1/2 documentation
-- Owner action tracker for GBP / GSC / citations / parent link
+- No required status checks reported on the branch
+- Branch protection API: not configured
 
-## Excluded from commit
+## Contents shipped
 
-- `.env*` / credentials
-- `release-evidence/` (gitignored local backup)
-- Unrelated personal files
-
-## Merge policy
-
-- Do not bypass branch protection or required reviews
-- Merge only when checks pass or when no required checks exist
-- Production deploys via existing Vercel Git integration on `main`
+76 files — podcast landing + guide, business config, SEO validators, EN/BN updates, documentation pack.
