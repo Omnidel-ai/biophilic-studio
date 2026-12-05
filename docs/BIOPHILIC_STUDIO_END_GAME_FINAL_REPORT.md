@@ -193,3 +193,15 @@ Real browser click on www.vatika.ai `#contact` → "Book the Biophilic Studio po
 
 ### Branch protection retry
 Still **404 / admin:false** after the owner's "done" (Vercel was approved, GitHub admin was not). `docs/ops/main-ruleset.json` is ready; apply with the 3 commands in `GITHUB_BRANCH_PROTECTION_REPORT.md`.
+
+### Vercel Git proof — PRODUCTION (2026-12-05 ~15:08 IST) ✅ A COMPLETE
+
+| Proof | Evidence |
+|---|---|
+| Preview from a PR | PR #8 head `484a9a4` → **`dpl_7Tunm34d9a2o6WPcCqzsn1u6TYws`**, `target:null` (preview), READY, `githubCommitRef: docs/master-execution-pass-2`; later push `f6e68d3` → `dpl_DtwCskKFVznDZVoTXZdTLxYwasQ6` (preview). PR checks: `Vercel`=pass, `Vercel Preview Comments`=pass, bot comment present |
+| Production from a `main` merge | Merge of PR #8 → `main@132920d5f0e57d505ebca8b90e1c1161745ae5eb` → **`dpl_278TZvrQXFBkec85cbMHSKfUmkZv`**, **`source: "git"`**, `target: production`, READY in ~3 s of build, `aliasError:null`, aliases `biophilic-studio.vercel.app` + `…-asitsarkar-5954s-projects.vercel.app` + `…-git-main-…vercel.app`. Not a CLI/MCP deploy — the first deployment on this project with `source:git` |
+| Settings | production branch `main`, previews on (default for a Git-linked project; a non-`main` branch produced a preview, `main` produced production) |
+| Live after | `biophilic-studio.vercel.app` `/`, `/podcast-studio-new-town`, `/sitemap.xml` → 200 |
+| Rollback | promote `dpl_Dtb27PrLSj2t7VSdQRMXDvje6MSk` (prior prod, `59e2cbf`) |
+
+Note: `f6e68d3` (reconciliation docs) was pushed to the PR branch seconds **after** PR #8 had already been merged, so it was not in `main`; it is carried by this follow-up PR (#9). Production deploys from `main` are now automatic — each merged PR creates one.
