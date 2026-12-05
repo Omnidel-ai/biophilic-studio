@@ -35,3 +35,6 @@ No unapproved media was copied into the repo.
 | 4 | Recap + month's enquiry learnings | Post | Parent vatika.ai social | Landing page |
 
 Rules: only real footage of the actual studio; creator consent in writing; no fake testimonials; captions in EN + BN where possible.
+
+## Addendum — 2026-12-05 PM
+Re-searched the repo and `Downloads`, `Videos`, `Desktop`, `Documents` (depth 3) for `*.mp4`/`*.mov`: **0 files**. `promoVideos` stays `[]` and the section stays hidden (validated by CI). To go live: drop approved files in `videos/`, add `{src,poster,title}` entries in `js/business-config.js`, run the validators.

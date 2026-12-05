@@ -546,13 +546,82 @@
     } catch (e) {}
   }
 
+  /**
+   * GA4 loader — privacy first.
+   * - Loads NOTHING (no script, no cookies) until a real Measurement ID is set in
+   *   business-config.js -> analytics.ga4MeasurementId.
+   * - Skips entirely when the browser sends Do-Not-Track or Global Privacy Control.
+   * - Consent Mode defaults: ad_storage / ad_user_data / ad_personalization = denied;
+   *   analytics_storage follows analytics.analyticsStorageDefault ('granted' | 'denied').
+   * - Google signals and ad personalisation are disabled; no PII is ever sent.
+   * Expose window.BSAnalytics.setConsent(true|false) for a future consent banner.
+   */
+  function initAnalytics() {
+    var cfg = B.analytics || {}
+    var id = cfg.ga4MeasurementId || ''
+    if (!/^G-[A-Z0-9]{6,12}$/.test(id)) return
+    var dnt =
+      navigator.doNotTrack === '1' ||
+      window.doNotTrack === '1' ||
+      navigator.globalPrivacyControl === true
+    if (dnt && cfg.respectDoNotTrack !== false) return
+    window.dataLayer = window.dataLayer || []
+    window.gtag = function () {
+      window.dataLayer.push(arguments)
+    }
+    window.gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: cfg.analyticsStorageDefault === 'denied' ? 'denied' : 'granted',
+    })
+    window.gtag('js', new Date())
+    window.gtag('config', id, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+    })
+    var s = document.createElement('script')
+    s.async = true
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id)
+    document.head.appendChild(s)
+    window.BSAnalytics = {
+      setConsent: function (granted) {
+        window.gtag('consent', 'update', {
+          analytics_storage: granted ? 'granted' : 'denied',
+        })
+      },
+    }
+  }
+
+  /** Map a tracked element to a lead method, or '' if it is plain navigation. */
+  function leadMethod(el) {
+    var href = (el.getAttribute('href') || '').toLowerCase()
+    var key = (el.getAttribute('data-track') || '').toLowerCase()
+    if (href.indexOf('tel:') === 0) return 'phone'
+    if (href.indexOf('wa.me/') !== -1 || href.indexOf('whatsapp.com') !== -1) return 'whatsapp'
+    if (href.indexOf('mailto:') === 0) return 'email'
+    if (href.indexOf('docs.google.com/forms') !== -1 || key.indexOf('form_fallback') !== -1) return 'form'
+    return ''
+  }
+
   function bindTracking() {
     document.querySelectorAll('[data-track]').forEach(function (el) {
       el.addEventListener('click', function () {
-        track(el.getAttribute('data-track'), {
+        var key = el.getAttribute('data-track')
+        track(key, {
           href: el.getAttribute('href') || '',
           label: (el.textContent || '').trim().slice(0, 80),
         })
+        var method = leadMethod(el)
+        if (method) {
+          // Lead INTENT (contact click) — not a confirmed booking.
+          track('generate_lead', {
+            lead_method: method,
+            lead_source: key,
+            page_path: window.location.pathname,
+            currency: 'INR',
+          })
+        }
       })
     })
   }
@@ -597,12 +666,14 @@
       wireBusinessLinks()
       bindLangToggle()
       renderPromoVideos()
+      initAnalytics()
       bindTracking()
     })
   } else {
     wireBusinessLinks()
     bindLangToggle()
     renderPromoVideos()
+    initAnalytics()
     bindTracking()
   }
 

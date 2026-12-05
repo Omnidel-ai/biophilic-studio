@@ -149,3 +149,22 @@ Sources re-fetched today: newtownpodcaststudio.com, dksstudio.in/podcast.html, B
 ### Positioning (unchanged, reinforced)
 
 "Biophilic podcast room at Downtown Mall, New Town — plant-wall sets, transparent hourly rates from ₹1,000, WhatsApp booking." Podcast landing `/podcast-studio-new-town` remains the **primary** podcast target; homepage targets the brand.
+
+---
+
+## Addendum 2 — 2026-12-05 PM live re-check (end-game pass)
+
+**Source (fetched today):** `bookmypodcaststudio.com/studios?city=kolkata&area=new-town`. **SERP/Maps position scraping was attempted and is NOT used** (Bing returned unrelated results; Google Maps is a JS shell) — so there are **no rank claims** in this document. Third-party ratings below are *their* public numbers as displayed by the directory, not ours.
+
+| New Town studio (directory) | Google rating shown | Reviews shown | Published rate |
+|---|---|---|---|
+| Koral Records | 5.0 | 18 | on request |
+| Newtown Podcast Studio | 5.0 | 13 | ₹1,200 / session |
+| JMR Music Studio | 4.8 | 107 | on request |
+| *Biophilic Studio* | — | — | **not listed** |
+
+Nearest outside New Town (directory "near" list): DKS Studio 3.2 km, Studio AVB 4.5 km, Gayatri Studios 4.7 km, Kred Studios 4.7 km, Muzik Factory 4.9 km, Bose & Beats 4.9 km.
+
+**Keyword map (unchanged pages, no doorway pages):** `/podcast-studio-new-town` = primary for "podcast studio new town (kolkata)", "podcast recording studio new town", "podcast studio rental new town"; `/` = brand + broader "podcast & video studio, New Town, Kolkata" (title de-duplicated in this pass to stop home and landing competing for the identical phrase); `/guides/prepare-first-podcast-recording` = informational ("how to prepare for first podcast recording"). No neighbourhood pages (Salt Lake, Rajarhat, Action Area III…) will be created — thin duplicates risk a doorway-page classification.
+
+**Take-away:** the directory ranks by Google rating with ≥10 reviews, so the sequence remains GBP → genuine reviews → directory listing. Biophilic Studio's differentiators stay: biophilic set, published block rates, Downtown Mall access — never competitor claims.

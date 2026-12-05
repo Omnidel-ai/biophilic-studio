@@ -1,7 +1,13 @@
-# Parent Website (vatika.ai) Link Report
+﻿# Parent Website (vatika.ai) Link Report
 
 **Date:** 2026-12-05
-**Status:** PARTIAL — PR opened on the parent repo, **not merged** (production vatika.ai belongs to the parent web owner)
+**Status:** PARTIAL — PR #4 **held** (would not reach the live site; promoting `master` would regress it). Live-lineage port opened as PR #5, **not merged, not deployed**.
+
+> **2026-12-05 PM correction.** The original plan (merge #4 → link appears on vatika.ai) is wrong. Evidence: `www.vatika.ai/privacy-policy` = 200 and `/contact` = 404 on the live site, whereas `master` (`src/app/…`) has `/contact` and no `/privacy-policy`; the live site matches the root-`app/` lineage of branch `fix-nine-legal-nav` (PR #3, unmerged). The `karmyog-vatika-nine` Vercel project (owns `vatika.ai` + `www.vatika.ai`) last built `master@738896a` from Git on 2026-08-06; every production deploy since 2026-08-08 is a CLI upload (no git metadata), and Git preview deploys for PR #3/#4 are `BLOCKED`. See `docs/END_GAME_INITIAL_AUDIT.md` §5.
+>
+> - **PR #4** (`master`): left open with an explanatory comment — merging it is harmless to the live site but can trigger/justify a `master` promotion that replaces it.
+> - **PR #5** https://github.com/Omnidel-ai/karmyog-vatika/pull/5 — same additive link in `lib/site.ts` + `components/ContactSection.tsx`, base `fix-nine-legal-nav`; `npm ci` + `tsc --noEmit` clean. The owner must merge it with/after #3 and deploy via their usual CLI flow, then verify with `curl -s https://www.vatika.ai/ | grep biophilic-studio`.
+> - Live click-through of the parent link: **NOT VERIFIED — link is not live** (checked: `biophilic-studio` count on vatika.ai home = 0).
 
 ## Repo found and accessible
 
