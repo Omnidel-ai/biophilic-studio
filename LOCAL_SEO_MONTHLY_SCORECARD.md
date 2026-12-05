@@ -1,6 +1,6 @@
-# Local SEO Monthly Scorecard — Biophilic Studio
+﻿# Local SEO Monthly Scorecard — Biophilic Studio
 
-**Month:** December 2025 (baseline)  
+**Month:** December 2026 (baseline)  
 **Prepared by:** Release agent (website + technical baseline only)
 
 ## Baseline (observed, not rankings)
@@ -8,7 +8,7 @@
 | Item | Status | Evidence |
 |------|--------|----------|
 | Production release | COMPLETED | Merge `3e34502`, deploy `dpl_4GW5166VM1YUM8dziZPXB1Bvu77S` |
-| Technical validators | 25/25 PASS | `scripts/validate-seo.mjs` |
+| Technical validators | 29/29 PASS (validate-seo) · 92/92 links · secret-scan clean | `scripts/*.mjs`, CI check `SEO, assets, links, secrets` |
 | Sitemap URLs live | 3 | `/`, `/podcast-studio-new-town`, `/guides/prepare-first-podcast-recording` |
 | Booking phone on site | +91 91239 87344 | Production homepage + landing |
 | GBP verified | NOT YET | Owner action |
@@ -46,7 +46,7 @@ Podcast Studio New Town Kolkata · Podcast Studio in New Town · Podcast Studio 
 
 | Metric | Count |
 |---|---|
-| WA/call enquiries | Track from Dec 2025 |
+| WA/call enquiries | Track from Dec 2026 (GA4 `generate_lead` once ID live; Ops log is the source of truth) |
 | Form enquiries | |
 | Confirmed bookings | |
 
@@ -89,3 +89,17 @@ Record "not in top 20" rather than guessing. GSC average position ≠ Maps pack 
 | WhatsApp + call + form enquiries | Ops log | _owner_ | tracked |
 | Confirmed bookings | Ops log | _owner_ | tracked |
 | Referring domains (vatika.ai, BMPS) | GSC Links | 0 confirmed | 2 |
+
+### Monthly dashboard process (added 2026-12-05 end-game pass)
+
+| Step | Who | When | Output |
+|---|---|---|---|
+| 1. Pull GSC Performance (landing, home, guide) + Pages indexing | SEO owner | 1st working day | Paste into tables above — **blank if no access, never estimated** |
+| 2. Pull GBP Insights (calls, directions, website clicks, reviews) | Ops | 1st working day | Same |
+| 3. GA4: `generate_lead` by `lead_method`/`lead_source`, sessions by channel | Analytics owner | 1st working day | Same — only after Measurement ID is live |
+| 4. Ops log: enquiries vs **confirmed** bookings | Ops | monthly | Source of truth; GA4 `generate_lead` is intent, not booking |
+| 5. Manual rank protocol above (incognito, Kolkata, pin = Downtown Mall) | SEO owner | monthly | "not in top 20" when absent |
+| 6. Run `node scripts/validate-seo.mjs && node scripts/check-links.mjs` and curl the 5 URLs | Dev | monthly + before any release | PASS/FAIL line in this file |
+| 7. Update `LOCAL_SEO_OWNER_ACTION_TRACKER.md` statuses; one-paragraph "what moved" | Dev/PM | monthly | Dated entry |
+
+**Dec 2026 baseline (2026-12-05):** 5/5 URLs 200 · 0 measured rankings · 0 Maps positions · 0 public reviews · GSC/GA4/GBP: no access · Referring domains: none confirmed.

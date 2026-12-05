@@ -1,0 +1,55 @@
+# GitHub Branch Protection Report
+
+**Date:** 2026-12-05 · **Status:** OWNER ACTION REQUIRED (verified blocked by permissions; check name verified from real runs)
+
+## Verified CI check name
+
+From `gh api repos/Omnidel-ai/biophilic-studio/commits/main/check-runs` and 4 real workflow runs (PR #2, PR #3 and their merges):
+
+| Field | Value |
+|---|---|
+| Workflow | `CI` (`.github/workflows/ci.yml`) — triggers: `pull_request` → `main`, `push` → `main` |
+| **Required-check context to use** | **`SEO, assets, links, secrets`** (the job `name:`; the job id is `validate`, which is *not* the context) |
+| Runtime | 8–12 s, 4/4 runs `success` |
+| Commit statuses | none (no Vercel status — project is not Git-linked) |
+
+## Attempt log
+
+| Attempt | Call | Result |
+|---|---|---|
+| Read protection | `GET /repos/Omnidel-ai/biophilic-studio/branches/main` | `protected:false` |
+| Read rulesets | `GET /repos/.../rulesets` | `[]` |
+| Create protection | `PUT /repos/.../branches/main/protection` body: required check `SEO, assets, links, secrets`, no force pushes/deletions | **404 Not Found** (GitHub returns 404 for non-admins) |
+| Permission check | `GET /repos/...` → `permissions` | `admin:false, maintain:false, push:true`; org membership role `member` |
+
+No workaround was attempted (no PAT hunting, no other account). The repo is public, so rulesets are available on the free plan once an admin applies them.
+
+## Owner steps (≈3 min, repo admin / org owner)
+
+**Repo → Settings → Rules → Rulesets → New branch ruleset** (preferred) — or Settings → Branches → Add rule:
+
+1. Target: default branch (`main`). Enforcement: Active.
+2. ✅ Restrict deletions · ✅ Block force pushes.
+3. ✅ Require a pull request before merging (approvals: 0 is fine for a solo team; set 1 if two people).
+4. ✅ Require status checks to pass → add **`SEO, assets, links, secrets`** (appears after it has run once — it has). Leave "Require branches to be up to date" **off** (static site, avoids merge churn).
+5. After the Vercel link exists, optionally add the Vercel preview check too.
+
+CLI equivalent for an admin:
+
+```bash
+gh api -X PUT repos/Omnidel-ai/biophilic-studio/branches/main/protection \
+  -H "Accept: application/vnd.github+json" --input - <<'JSON'
+{"required_status_checks":{"strict":false,"contexts":["SEO, assets, links, secrets"]},
+ "enforce_admins":false,"required_pull_request_reviews":null,"restrictions":null,
+ "allow_force_pushes":false,"allow_deletions":false}
+JSON
+```
+
+## Safe test after the rule is on
+
+1. Branch from `main`, break a link in `sitemap.xml` (e.g. add `<loc>https://biophilic-studio.vercel.app/nope</loc>`), open PR → check **must fail** and **Merge must be blocked**.
+2. Revert → check green → merge enabled. Do **not** test on `main` directly.
+
+## Evidence the gate is useful today
+
+All four validators (`validate-seo` 29 checks, `review-assets`, `check-links` 92, `secret-scan`) run in CI; this pass's PR is itself the live proof that the check runs on every PR (see the PR's Checks tab).

@@ -1,6 +1,6 @@
-# Local SEO — Owner Action Tracker
+﻿# Local SEO — Owner Action Tracker
 
-**Updated:** 2026-12-05 (master execution pass)
+**Updated:** 2026-12-05 PM (end-game pass — reconciled against live state; see `docs/BIOPHILIC_STUDIO_END_GAME_FINAL_REPORT.md`)
 **Production blockers:** None for website code
 **Maps visibility blockers:** Exact pin + GBP verification
 **Status legend:** COMPLETED · PARTIAL · OWNER ACTION REQUIRED · BLOCKED · N/A
@@ -15,7 +15,7 @@
 | 4 | GBP strategy A vs B | OWNER ACTION REQUIRED (recommendation: **A** first, never duplicate) | Check for existing KarmYog Vatika profile at Downtown Mall | Ops + Founder | Google Business account | `GOOGLE_BUSINESS_PROFILE_FINAL_REPORT.md` | 0 | Yes |
 | 5 | GBP verification | OWNER ACTION REQUIRED | Official Google verification only | Listing owner | Google | Same | 0 | Yes |
 | 6 | BookMyPodcastStudio listing | OWNER ACTION REQUIRED (free; package ready) | Register at `/register`, paste package | Marketing | Studio e-mail | `BOOKMYPODCASTSTUDIO_REPORT.md` | 0 | Partial |
-| 7 | Parent link on vatika.ai | **PARTIAL** — PR open | Merge `karmyog-vatika` PR #4 | Parent web owner | Repo merge | https://github.com/Omnidel-ai/karmyog-vatika/pull/4 · `PARENT_WEBSITE_LINK_REPORT.md` | 0 | Partial |
+| 7 | Parent link on vatika.ai | **PARTIAL — PR #4 HELD (ineffective/unsafe), PR #5 open against the live lineage** | Parent owner: merge #5 (with/after #3) and deploy with their CLI flow; then curl `https://www.vatika.ai/` for the link | Parent web owner | Repo merge + Vercel deploy on `karmyog-vatika-nine` | https://github.com/Omnidel-ai/karmyog-vatika/pull/5 · #4 · `PARENT_WEBSITE_LINK_REPORT.md` | 0 | Partial |
 | 8 | Search Console property + sitemap | OWNER ACTION REQUIRED | Verify property, submit sitemap | SEO owner | GSC | `SEARCH_CONSOLE_GA4_STATUS.md` | 0 | No |
 | 9 | GA4 Measurement ID | OWNER ACTION REQUIRED | Send `G-…` ID | Analytics owner | GA4 admin | Same | 0 | No |
 | 10 | Promo video MP4s | OWNER ACTION REQUIRED (none found locally) | Provide approved files | Marketing | Media files | `VIDEO_MARKETING_REPORT.md` | 0 | No |
@@ -34,3 +34,20 @@
 | Competitor refresh | COMPLETED (`LOCAL_SEO_COMPETITOR_ANALYSIS.md` addendum) |
 | Light CRO | N/A — audit found no safe, needed change (see handover) |
 | Production smoke after CI/docs merges | COMPLETED — 200 on all 5 URLs; no site-content deploy needed |
+
+## End-game pass — 2026-12-05 PM (delta vs the table above)
+
+| Item | New status | Evidence |
+|---|---|---|
+| #1 Vercel↔GitHub link | OWNER (re-verified; CLI now authenticated but as `asitsa-dotcom`, a different account from the project owner `asitsarkar-5954`, so `project_not_found`) | `docs/END_GAME_INITIAL_AUDIT.md` |
+| #1a CI | COMPLETED — check name verified from 4+ real runs: **`SEO, assets, links, secrets`** | `docs/GITHUB_BRANCH_PROTECTION_REPORT.md` |
+| #1b Branch protection | OWNER — `PUT /protection` → 404, token has `push` not `admin`; rulesets `[]` | same |
+| #7 Parent link | PARTIAL — see row 7 | `PARENT_WEBSITE_LINK_REPORT.md` |
+| #8 GSC | OWNER — not signed in (verified); URL-prefix + HTML-file method documented | `docs/GOOGLE_SEARCH_CONSOLE_SETUP_REPORT.md` |
+| #9 GA4 | CODE READY — loader + `generate_lead` shipped inert (empty ID); needs `G-…` | `docs/GA4_BOOKING_CONVERSION_REPORT.md` |
+| #6 BMPS | OWNER — still not listed; New Town page lists 3 studios | `BOOKMYPODCASTSTUDIO_REPORT.md` |
+| #10 Video | OWNER — re-searched project + Downloads/Videos/Desktop/Documents: **0** MP4/MOV | `VIDEO_MARKETING_REPORT.md` |
+| #12 Citations / reviews | OWNER — 0 published / 0 reviews; Google rules re-read today | `docs/LOCAL_CITATIONS_AND_REVIEWS_TRACKER.md` |
+| #13 Ads | DRAFT — gates listed, nothing created | `docs/GOOGLE_ADS_DRAFT_STRATEGY.md` |
+| New: meta/title cannibalisation | FIXED in PR (home title de-duplicated; descriptions ≤155) | final report §Technical SEO |
+| New: opening hours 8:30–19:00 | OWNER — still unconfirmed by Operations; published on site + JSON-LD; do not push to GBP/ads until confirmed | `docs/GOOGLE_ADS_DRAFT_STRATEGY.md` |

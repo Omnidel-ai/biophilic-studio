@@ -1,4 +1,4 @@
-# BookMyPodcastStudio Report
+﻿# BookMyPodcastStudio Report
 
 **Date:** 2026-12-05
 **Status:** OWNER ACTION REQUIRED (package PREPARED; submission blocked on account creation/e-mail verification)
@@ -6,7 +6,7 @@
 ## Findings (live site, fetched 2026-12-05)
 
 - `https://www.bookmypodcaststudio.com/list-your-studio` → **free**: "No credit card, no commission and no paid tiers", sign-up at `/register`, sign-in at `/login`, "Claim this listing" flow for already-listed studios.
-- Kolkata directory (`/podcast-studios/kolkata`): **23 studios**, 6 publish rates (₹250–₹3,000), New Town has 2 (Newtown Podcast Studio, JMR Music Studio); DKS Studio listed under "Reckjoani". **Biophilic Studio / KarmYog Vatika is not listed** (checked the Kolkata page and the directory `sitemap.xml`).
+- Kolkata directory (`/podcast-studios/kolkata`): **23 studios**, 6 publish rates (₹250–₹3,000), New Town (area page re-checked 2026-12-05 PM) lists **3**: Koral Records 5.0 (18 Google reviews), Newtown Podcast Studio 5.0 (13), JMR Music Studio 4.8 (107) — ranked by Google rating with ≥10 reviews; the homepage dropdown shows 180 Kolkata listings across all studio categories (the 23 above is the podcast-studio category page); DKS Studio listed under "Reckjoani". **Biophilic Studio / KarmYog Vatika is not listed** (checked the Kolkata page and the directory `sitemap.xml`).
 - Listings are ranked by Google rating (≥10 reviews); a listing without a Maps profile will have no rating — another reason to resolve GBP first.
 - Directory does **not** take payment or commission; enquiries are relayed by the directory to the studio.
 

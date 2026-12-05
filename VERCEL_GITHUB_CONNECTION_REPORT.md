@@ -38,3 +38,19 @@ Attempted `PUT /branches/main/protection` with required check **"SEO, assets, li
 ## Rollback reference
 
 Prior production: `dpl_2ARkFvd25JQTbGUMn6zMgPzejzeF`. Current: `dpl_4GW5166VM1YUM8dziZPXB1Bvu77S`.
+
+---
+
+## Addendum — 2026-12-05 PM (end-game re-verification)
+
+| Check | Result |
+|---|---|
+| Still not Git-linked? | **Yes.** `get_git_deployment_context`: team `asitsarkar-5954's projects` (plan **hobby**) has one Git-linked project (`krishan-bir-chaudhary`); `biophilic-studio` has no `link`. No Vercel check on PRs #2/#3, no deploy on their merges |
+| Vercel GitHub App can see the repo? | `git_namespaces` → `Omnidel-ai` installed, `isAccessRestricted:false` → the dashboard link should work |
+| Hobby-plan caveat | Hobby cannot deploy **private** org repos (parent repo shows exactly that error). `Omnidel-ai/biophilic-studio` is **public**, so linking should be allowed; if Vercel refuses, move the project to a Pro team (e.g. `ram-badrinathans-projects`, plan pro, already hosts the Omnidel-ai repos) |
+| CLI | `vercel whoami` = `asitsa-dotcom`, team `asitsa-dotcoms-projects`; `vercel project inspect biophilic-studio` → `project_not_found`. The project belongs to account `asitsarkar-5954` → `vercel git connect` cannot be run from this machine without logging in as that account (interactive browser login — not done) |
+| MCP | Still no "connect repo" operation (`update_project` has no link field; `create_git_project` would create a *new* project — forbidden) |
+
+### Production deploy method used instead (no link required)
+
+`create_deployment` with `gitSource {type:"github", org:"Omnidel-ai", repo:"biophilic-studio", ref:"main", sha:<merge sha>}` on the **existing** project — builds exactly the merged commit and attaches git metadata (see the final report for the resulting `dpl_…`). Rollback = `request_rollback` / promote `dpl_4GW5166VM1YUM8dziZPXB1Bvu77S` (or the earlier `dpl_2ARkFvd25JQTbGUMn6zMgPzejzeF`).

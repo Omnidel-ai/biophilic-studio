@@ -39,6 +39,13 @@ ok('landing tel booking number', read('podcast-studio-new-town.html').includes('
 ok('business config script', html.includes('js/business-config.js'))
 ok('promoVideos empty by default', /promoVideos:\s*\[\s*\]/.test(cfg))
 
+// Analytics: ID must be empty or a well-formed G- ID; never hard-coded in HTML; lead event wired.
+const ga4 = (cfg.match(/ga4MeasurementId:\s*'([^']*)'/) || [])[1]
+ok('ga4 id empty or well-formed', ga4 === '' || /^G-[A-Z0-9]{6,12}$/.test(ga4 || 'x'), `value=${ga4}`)
+ok('no hard-coded gtag/GTM in html', ![html, read('podcast-studio-new-town.html'), read('guides/prepare-first-podcast-recording.html')].some((h) => /googletagmanager\.com|gtag\(/.test(h)))
+ok('generate_lead event wired', main.includes("track('generate_lead'"))
+ok('analytics denies ad consent by default', main.includes("ad_storage: 'denied'") && main.includes("ad_user_data: 'denied'"))
+
 const jsonMatch = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)
 try {
   JSON.parse(jsonMatch[1])

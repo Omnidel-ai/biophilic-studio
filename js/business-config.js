@@ -110,6 +110,17 @@ window.BS_BUSINESS = {
   },
 
   /**
+   * Analytics — leave ga4MeasurementId EMPTY until the owner supplies the real
+   * "G-XXXXXXXXXX" ID from the existing GA4 property (never invent or create a duplicate).
+   * While empty, no analytics script loads and no cookies are set.
+   */
+  analytics: {
+    ga4MeasurementId: '',
+    analyticsStorageDefault: 'granted', // owner/legal to confirm; 'denied' until a consent banner exists
+    respectDoNotTrack: true,
+  },
+
+  /**
    * Promotional videos — leave empty until approved files are in /videos/.
    */
   promoVideos: [],
