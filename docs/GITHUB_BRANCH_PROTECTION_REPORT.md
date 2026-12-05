@@ -62,3 +62,31 @@ All four validators (`validate-seo` 29 checks, `review-assets`, `check-links` 92
 - Permissions re-checked: `gh api repos/Omnidel-ai/biophilic-studio` → `admin:false`, `push:true`. `GET branches/main/protection` → 404; `GET rulesets` → `[]` (no rule exists). Cannot configure → **OWNER ACTION (repo admin)**.
 - No harmless test PR was opened for protection: with no rule in place it would prove nothing. PR #6 was itself a real change that went PR → CI green → merge.
 - Until a rule exists, the discipline is procedural (feature branch + PR + green CI before merge), as followed for #1–#6.
+
+
+---
+
+## Addendum — 2026-12-05 (master execution pass): still owner-only; ready-to-apply ruleset
+
+Re-read: `gh api repos/Omnidel-ai/biophilic-studio` → `permissions {admin:false, maintain:false, push:true}`; `GET branches/main/protection` → 404 (unprotected); `GET rulesets` → `[]`; org role `member`. **No admin session exists, so nothing was applied, and nothing was "tested" against a rule that does not exist.** Check context re-verified from the latest run on `main`: `SEO, assets, links, secrets` (run `47503633758`, success).
+
+Settings that satisfy the brief (PR required, exact check, no ordinary bypass, owner not locked out):
+
+| Setting | Value | Why |
+|---|---|---|
+| Required check | `SEO, assets, links, secrets` (job `name:`, not the id `validate`) | Exact context from successful runs |
+| Pull request required | yes, **0 approvals** | A solo owner can still open + merge their own PR; raise to 1 once a second reviewer exists |
+| Bypass | **none** (empty bypass list) | No ordinary bypass. The owner is never locked out: PR → CI → merge always works, and the ruleset can be switched to *Disabled* in Settings in an emergency |
+| Force push / deletion | blocked | |
+| Up-to-date branch | off | static site, avoids merge churn |
+
+Ready file: `docs/ops/main-ruleset.json`. Apply as an org owner / repo admin (`gh auth login` as that user):
+
+```powershell
+gh api -X POST repos/Omnidel-ai/biophilic-studio/rulesets --input docs/ops/main-ruleset.json
+gh api repos/Omnidel-ai/biophilic-studio/rulesets            # read back
+gh api repos/Omnidel-ai/biophilic-studio/branches/main --jq .protected
+```
+
+Then test: branch → deliberately broken sitemap `<loc>` → PR check red → Merge blocked → revert → green → merge. Also `git push origin main` directly must be rejected. Until the rule exists the discipline is procedural (PRs #1–#7 all went branch → green CI → merge).
+

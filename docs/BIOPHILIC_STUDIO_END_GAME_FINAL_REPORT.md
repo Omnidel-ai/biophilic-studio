@@ -157,3 +157,28 @@ GitHub write ✔ / admin ✘ · Vercel project ✔ (MCP) / CLI ✘ (wrong accoun
 - Ranking/Maps/GSC numbers are intentionally blank — no access, none invented.
 - The headless-browser GA4 test used a fake ID with the Google request intercepted; the first real hit can only be confirmed in DebugView after the owner supplies the ID.
 - `analyticsStorageDefault:'granted'` is a privacy decision for the owner/legal; set `'denied'` to stay cookie-free until a banner exists.
+
+## MASTER EXECUTION PASS 2 — 2026-12-05 (afternoon) — supersedes the dashboards above
+
+### Status dashboard
+
+| 🟢 DONE | 🟡 PARTIAL | 👤 OWNER / OPS | ⛔ BLOCKED |
+|---|---|---|---|
+| **A** Vercel↔GitHub **connected** on the existing project (`vercel git connect`, "Connected") · **C** parent integrated, `/pay` + UPI/address + Biophilic link all kept, `tsc` 0 / `next build` 0, **deployed `dpl_HtuXcswSGbBJBVa9jgRAedxQNFng` to www.vatika.ai**, `/` `/privacy-policy` `/terms-of-use` `/pay` all 200, link present, target 200 · **H** mailbox verified = `connect@ky21c.org` (Google Workspace MX; `ky21.org` has no MX) · **J** validators + live QA + CI green · **K** Ads stay draft/paused/₹0 · hours omitted | **A** preview/prod auto-deploy proof — run by this docs PR (see ledger) · **C** parent changes are deployed but **uncommitted** in git (commit `/pay` branch!) | **B** repo admin: apply `docs/ops/main-ruleset.json` · **D** GBP Option A + entrance photos · **E** GSC property + verification file/meta · **F** real `G-…` ID · **H** BookMyPodcastStudio registration (mailbox click) · **G** Ops hours · **I** MP4s/reviews | **B** `admin:false` (org role `member`) · **D/E/F** no Google session · **H** can't read the mailbox · Place ID (no verified GBP) |
+
+### Evidence ledger
+
+| Item | Value |
+|---|---|
+| Prod (biophilic) at start | `dpl_Dtb27PrLSj2t7VSdQRMXDvje6MSk` @ `main` **`59e2cbf`** (PR #6). The brief's `ada7ee5` (PR #7) is docs-only and was never deployed — corrected |
+| Vercel link | project `prj_lLXoZtPxF0CnUvFCSkN3thjwJJg7`, team `team_3A4nkkZEPYDdUBmhr4YJ7W2M`; CLI login as `asitsarkar-5954` (owner-approved on official vercel.com device screen); `vercel git connect https://github.com/Omnidel-ai/biophilic-studio` → Connected |
+| Parent deploy | `dpl_HtuXcswSGbBJBVa9jgRAedxQNFng` (prod, Ready, aliases `vatika.ai`, `www.vatika.ai`); rollback `dpl_BXYempFXxMQkpxwnKKbGywwPsVTt`; base commit `650d0cc` (PR #5) + uncommitted `/pay` work; backup `C:\Users\asits\projects\_backups\karmyog-vatika-nine-live-20261205-145759` + `stash@{0}` |
+| Parent proof | visible-text diff live vs local build: `/pay` 29/29 identical, `/privacy-policy` 74/74, `/terms-of-use` 63/63; `/` differs only by the 2 Biophilic lines |
+| CI | check `SEO, assets, links, secrets`; latest main run `47503633758` success; local: validate-seo 0 fail, check-links 92/92, secret-scan clean |
+| Docs PR | `docs/master-execution-pass-2` (this PR) → CI → Vercel preview → merge → Vercel production (proof of auto-deploy: see Vercel report) |
+
+### Owner checklist (remaining, each minutes)
+1. Repo admin: `gh api -X POST repos/Omnidel-ai/biophilic-studio/rulesets --input docs/ops/main-ruleset.json`, read back, run the broken-sitemap test.
+2. Google: GBP claim + entrance photos; GSC URL-prefix + verification file name/content; GA4 `G-…` ID.
+3. Register at BookMyPodcastStudio with `connect@ky21c.org`.
+4. Ops: opening hours (written). 5. Commit the parent's `/pay` work to a branch.
