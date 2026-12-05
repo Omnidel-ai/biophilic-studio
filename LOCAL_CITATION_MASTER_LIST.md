@@ -1,7 +1,7 @@
 # Local Citation Master List
 
 **Date:** 2026-12-05  
-**NAP standard:** Biophilic Studio · F-127, First Floor, Downtown Mall (Block-C), Uniworld City Commercial Complex, New Town, Kolkata 700156 · +91 91239 87344 · https://biophilic-studio.vercel.app/podcast-studio-new-town.html
+**NAP standard:** Biophilic Studio · F-127, First Floor, Downtown Mall (Block-C), Uniworld City Commercial Complex, New Town, Kolkata 700156 · +91 91239 87344 · https://biophilic-studio.vercel.app/podcast-studio-new-town
 
 **Rule:** Do not mark Published unless a public URL is live. No paid subscriptions without owner approval.
 
@@ -26,3 +26,7 @@
 2. Always use +91 91239 87344 for booking citations.
 3. Prefer podcast landing as website for podcast directories; homepage OK for brand directories.
 4. Do not copy competitor equipment SKUs into listings.
+
+## Status update (2026-12-05)
+
+See CITATION_EXECUTION_STATUS.md for the current per-directory status. Canonical landing URL is the clean URL (no .html).
