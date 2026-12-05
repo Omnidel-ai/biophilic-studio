@@ -46,6 +46,14 @@ ok('no hard-coded gtag/GTM in html', ![html, read('podcast-studio-new-town.html'
 ok('generate_lead event wired', main.includes("track('generate_lead'"))
 ok('analytics denies ad consent by default', main.includes("ad_storage: 'denied'") && main.includes("ad_user_data: 'denied'"))
 
+// Opening hours: NOT confirmed by Operations -> must not be published anywhere (site or schema).
+// Remove these checks only in the PR that adds Operations-confirmed hours.
+const pagesForHours = ['index.html', 'podcast-studio-new-town.html', 'guides/prepare-first-podcast-recording.html']
+const allHtml = pagesForHours.map(read).join('\n')
+ok('no OpeningHoursSpecification in schema', !/OpeningHoursSpecification|openingHours/i.test(allHtml))
+ok('no unconfirmed 8:30/19:00 hours in html', !/8:30|08:30|19:00|7:00\s*PM|৮:৩০/i.test(allHtml))
+ok('no unconfirmed hours in config/i18n', !/8:30|08:30|19:00|7:00\s*PM|৮:৩০|hoursOpens|hoursCloses|hoursDisplay/i.test(main + cfg))
+
 const jsonMatch = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)
 try {
   JSON.parse(jsonMatch[1])

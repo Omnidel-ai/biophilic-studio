@@ -3,7 +3,7 @@
 **Date:** 2026-12-05
 **Status:** PLAN COMPLETED — **NOT ACTIVATED. No account created, no spend, no billing.** Requires owner approval + budget sign-off.
 
-**Preconditions before any spend:** (1) GA4 + conversion events live, (2) GBP verified (for call/location assets), (3) booking phone answered 8:30–19:00, (4) owner approves daily cap in writing. CPC/volume numbers below are **unknown until Keyword Planner is opened by the account owner** — none are invented.
+**Preconditions before any spend:** (1) GA4 + conversion events live, (2) GBP verified (for call/location assets), (3) booking phone answered during Operations-confirmed hours, (4) owner approves daily cap in writing. CPC/volume numbers below are **unknown until Keyword Planner is opened by the account owner** — none are invented.
 
 ## Structure
 
@@ -26,7 +26,7 @@ free, jobs, job, vacancy, course, courses, training, class, how to, tutorial, so
 
 ## Responsive Search Ads (≤30-char headlines, ≤90-char descriptions)
 
-**C1 headlines (pick 15):** Podcast Studio in New Town · Downtown Mall, New Town · Video Podcast Studio Kolkata · From ₹1,000 per Hour · Biophilic Plant-Wall Sets · Audio & Video Podcast Room · Book on WhatsApp Today · Open 8:30 AM – 7:00 PM · 4-Hour Package ₹3,500 · Full-Day Package ₹7,000 · Record Your First Podcast · Interviews & Content Days · Transparent Studio Rates · karmyog Vātika Studio · Call +91 91239 87344
+**C1 headlines (pick 15):** Podcast Studio in New Town · Downtown Mall, New Town · Video Podcast Studio Kolkata · From ₹1,000 per Hour · Biophilic Plant-Wall Sets · Audio & Video Podcast Room · Book on WhatsApp Today · 4-Hour Package ₹3,500 · Full-Day Package ₹7,000 · Record Your First Podcast · Interviews & Content Days · Transparent Studio Rates · karmyog Vātika Studio · Call +91 91239 87344
 **Descriptions:** "Nature-inspired podcast & video recording room at Downtown Mall, New Town. Rental from ₹1,000/hour." · "Plant-wall sets, lights, mics & cameras. 4h ₹3,500 · 6h ₹5,000 · 8.5h ₹7,000. Book on WhatsApp." · "First time recording? Read our prep checklist, then book your slot with Operations." · "Taxes & overtime confirmed at booking. Call or WhatsApp +91 91239 87344."
 *Compliance:* no rating/"best"/"#1" claims, no editing/4K claims (not offered per site).
 

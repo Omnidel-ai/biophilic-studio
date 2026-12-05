@@ -50,4 +50,4 @@
 | #12 Citations / reviews | OWNER — 0 published / 0 reviews; Google rules re-read today | `docs/LOCAL_CITATIONS_AND_REVIEWS_TRACKER.md` |
 | #13 Ads | DRAFT — gates listed, nothing created | `docs/GOOGLE_ADS_DRAFT_STRATEGY.md` |
 | New: meta/title cannibalisation | FIXED in PR (home title de-duplicated; descriptions ≤155) | final report §Technical SEO |
-| New: opening hours 8:30–19:00 | OWNER — still unconfirmed by Operations; published on site + JSON-LD; do not push to GBP/ads until confirmed | `docs/GOOGLE_ADS_DRAFT_STRATEGY.md` |
+| OPERATIONS CONFIRMATION REQUIRED — OPENING HOURS | OPS — unconfirmed; REMOVED from site + JSON-LD (PR fix/remove-unverified-studio-hours); do not publish to GBP/ads/directories until confirmed. See `docs/OPERATIONS_CONFIRMATION_OPENING_HOURS.md` | `docs/GOOGLE_ADS_DRAFT_STRATEGY.md` |

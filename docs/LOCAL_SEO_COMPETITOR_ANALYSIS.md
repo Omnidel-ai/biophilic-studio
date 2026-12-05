@@ -83,7 +83,7 @@ Directory opportunity: https://www.bookmypodcaststudio.com/podcast-studios/kolka
 2. **Transparent block pricing** from ₹1,000/hour.
 3. **Downtown Mall accessibility** for guests/parking narrative (mall context).
 4. **Parent brand depth** — karmyog Vātika / New Town biophilic credentials (15 years story) without inventing podcast awards.
-5. **Weekend/daytime studio hours** published 8:30–19:00 (contrast DKS weekday-only if that remains true).
+5. ~~Weekend/daytime studio hours~~ — no hours are published until Operations confirms; do not claim a weekend advantage yet.
 6. **Dual use** — podcast + meetings + content + greenery upsell (ecosystem).
 
 ---

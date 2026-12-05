@@ -6,7 +6,7 @@
 
 - [ ] Owner reviews branch `feat/biophilic-studio-complete-optimization`
 - [ ] Confirm phone `+91 91239 87344` is still correct (or update `js/business-config.js`)
-- [ ] Confirm hours 08:30–19:00
+- [ ] Operations confirms opening hours (none published; see docs/OPERATIONS_CONFIRMATION_OPENING_HOURS.md)
 - [ ] Optional: add promo videos + `promoVideos` entries
 - [ ] Optional: add GA4 ID snippet in `index.html` head
 - [ ] Spot-check EN/BN on staging / Vercel Preview

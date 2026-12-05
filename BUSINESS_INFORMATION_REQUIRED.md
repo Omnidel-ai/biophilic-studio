@@ -14,7 +14,7 @@ Do **not** invent these values. Update `js/business-config.js` when confirmed.
 | GA4 measurement ID | missing | Supply to enable conversion events via `gtag` |
 | Search Console verification | missing | Owner verifies |
 | GBP ownership | unknown | Owner claims/creates once |
-| Operating hours exceptions | 08:30–19:00 daily on Biophilic site | Confirm holidays / closed days vs parent Mon–Sat hours |
+| Opening hours | NOT PUBLISHED — OPERATIONS CONFIRMATION REQUIRED — OPENING HOURS — none published on site/schema | Ops to supply days + times (and holidays); parent Mon–Sat hours are a different property |
 | Promo videos | none | Supply files under `videos/` |
 | BookMyPodcastStudio listing | not listed | Owner submit (see `DIRECTORY_LISTING_CHECKLIST.md`) |
 | Equipment model sheet | generic truthful list only | Optional detailed inventory for competitive parity |

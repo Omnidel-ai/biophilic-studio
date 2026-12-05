@@ -24,7 +24,7 @@ Registration needs an account (e-mail verification) and acceptance of the site's
 | Phone / WhatsApp | +91 91239 87344 · https://wa.me/919123987344 |
 | E-mail | connect@ky21c.org |
 | Website | https://biophilic-studio.vercel.app/podcast-studio-new-town |
-| Hours | 8:30 AM – 7:00 PM daily (confirm) |
+| Hours | NOT PUBLISHED — OPERATIONS CONFIRMATION REQUIRED — OPENING HOURS |
 | Rates | ₹1,000/hour · ₹3,500/4 h · ₹5,000/6 h · ₹7,000/8.5 h (GST/overtime confirmed at booking) |
 | Services | Audio podcast recording · Video podcast recording · Interviews · Content days / meetings |
 | Equipment (categories only — no invented SKUs) | Condenser microphones · multi-channel mixer · acoustic treatment · cameras & lighting · display screen · Wi-Fi |

@@ -93,7 +93,7 @@ GitHub write ✔ / admin ✘ · Vercel project ✔ (MCP) / CLI ✘ (wrong accoun
 1. **Vercel dashboard:** project `biophilic-studio` → Settings → Git → Connect `Omnidel-ai/biophilic-studio`, prod branch `main` (if Hobby refuses, move project to the Pro team). Then every merge deploys itself and I stop using the manual `create_deployment` path.
 2. **GitHub admin:** apply the ruleset in `docs/GITHUB_BRANCH_PROTECTION_REPORT.md` (require `SEO, assets, links, secrets`).
 3. **GBP (Option A):** check Business Profile Manager for an existing KarmYog Vatika profile at Downtown Mall → claim/optimise; photograph entrance signage (F-127 vs "Shop 127"); verify via Google; send me the profile URL + Place ID.
-4. **Operations:** confirm the 8:30–19:00 hours and the phone-answered window.
+4. **Operations:** supply the real opening hours + phone-answered window (none are published; the former 8:30–19:00 was unconfirmed and removed).
 5. **Parent owner:** merge PR #5 (with/after #3) → deploy with the usual CLI flow → `curl https://www.vatika.ai/ | grep biophilic-studio`; decide what to do with `master` (it is behind live).
 6. **GSC:** add URL-prefix property, send the HTML-file name/content (or meta tag) → I ship it; submit `sitemap.xml`.
 7. **GA4:** send the existing property's `G-…` ID; mark `generate_lead` a key event; check DebugView.

@@ -36,7 +36,7 @@
 - **Primary category:** Podcast studio (if offered) else Recording studio. **Secondary:** Video production service; Photography studio is *not* recommended.
 - **Phone:** +91 91239 87344 · **Website:** `https://biophilic-studio.vercel.app/podcast-studio-new-town` · **Appointment/booking link:** same URL or `https://wa.me/919123987344`
 - **Address:** F-127, First Floor, Downtown Mall (Block-C), Uniworld City Commercial Complex, New Town, Kolkata 700156
-- **Hours:** 8:30 AM – 7:00 PM daily (confirm with Operations before publishing)
+- **Hours:** NOT PUBLISHED — OPERATIONS CONFIRMATION REQUIRED — OPENING HOURS
 - **Description (≤750 chars):** "Biophilic Studio is karmyog Vātika's nature-inspired podcast and video recording room at Downtown Mall, New Town. Record audio podcasts, video podcasts, interviews and content days with living plant walls, warm lighting and professional recording gear. Transparent rental from ₹1,000/hour. Book on WhatsApp or call +91 91239 87344."
 - **Services:** Hourly studio rental ₹1,000 · 4-hour ₹3,500 · 6-hour ₹5,000 · Full-day 8.5 h ₹7,000.
 - **Photos:** the 7 gallery images in `/images/` (real interiors). Add entrance/signage photo once taken.

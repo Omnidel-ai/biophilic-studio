@@ -30,18 +30,14 @@ window.BS_BUSINESS = {
   whatsappPrefill:
     "Hi, I'd like to book Biophilic Studio (podcast studio) at Downtown Mall, New Town.",
 
-  hoursDisplay: '8:30 AM – 7:00 PM',
-  hoursOpens: '08:30',
-  hoursCloses: '19:00',
-  hoursDays: [
-    'Monday',
-    'Tuesday',
-    'Wednesday',
-    'Thursday',
-    'Friday',
-    'Saturday',
-    'Sunday',
-  ],
+  /**
+   * OPERATIONS CONFIRMATION REQUIRED — OPENING HOURS.
+   * Studio opening hours are NOT confirmed by Operations, so none are published
+   * (no hours text, no OpeningHoursSpecification). Do not add hours until Operations
+   * confirms them in writing; then restore from docs/OPERATIONS_CONFIRMATION_OPENING_HOURS.md.
+   * Parent Vātika hours are managed in the karmyog-vatika repo and are NOT changed here.
+   */
+  hoursConfirmed: false,
 
   /**
    * ADDRESS RECONCILIATION (do not invent sameness)

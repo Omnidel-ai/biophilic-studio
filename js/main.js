@@ -157,7 +157,7 @@
       svc_also: 'Also suited for interviews, workshops & creator collaborations.',
       rates_eyebrow: 'On rent',
       rates_title: 'Simple hourly packages',
-      rates_lede: 'Open 8:30 AM – 7:00 PM. Gear & biophilic sets included.',
+      rates_lede: 'Gear & biophilic sets included.',
       rate_hour: '/ hour',
       rate_4h: '/ 4 hours',
       rate_6h: '/ 6 hours',
@@ -232,7 +232,8 @@
       findus_lede:
         'Biophilic Studio operates inside karmyog Vātika at Downtown Mall (Uniworld City Commercial Complex), New Town, Kolkata — easy parking and guest access for podcast sessions and meetings.',
       findus_address_label: 'Studio address',
-      findus_hours_label: 'Hours',
+      findus_hours_label: 'Availability',
+      findus_hours_text: 'Confirm your slot on WhatsApp or by phone before you visit.',
       findus_note:
         'Map shows Downtown Mall. Ask for karmyog Vātika / Biophilic Studio at F-127, First Floor when you arrive. Older materials may say Shop No. 127 — confirm the entrance with Operations if needed.',
       faq_eyebrow: 'FAQ',
@@ -242,7 +243,7 @@
         'Studio room access plus biophilic sets and core gear — condenser mics, mixer, acoustic treatments, Wi-Fi, presentation screen, cameras and lights depending on your package needs. Confirm specifics when you enquire.',
       faq_q2: 'What are your hours?',
       faq_a2:
-        'Open 8:30 AM – 7:00 PM. Share preferred dates early for weekends and long shoots.',
+        'Studio slots are confirmed when you book on WhatsApp or by phone. Share preferred dates early for weekends and long shoots.',
       faq_q3: 'How do I book?',
       faq_a3:
         'WhatsApp +91 91239 87344, call the same number, email connect@ky21c.org, or fill the enquiry form below.',
@@ -259,7 +260,8 @@
       contact_title: 'Reserve your slot',
       contact_lede:
         'Book Free Consultation — tell us your date, duration, and what you are creating.',
-      contact_hours_label: 'Hours:',
+      contact_hours_label: 'Availability:',
+      contact_hours_text: 'confirm your slot on WhatsApp or by phone',
       contact_email_label: 'Email:',
       contact_address_label: 'Address:',
       form_title: 'Fill Enquiry Form',
@@ -351,7 +353,7 @@
       svc_also: 'সাক্ষাৎকার, ওয়ার্কশপ ও ক্রিয়েটর সহযোগিতার জন্যও উপযোগী।',
       rates_eyebrow: 'ভাড়ায়',
       rates_title: 'সহজ ঘণ্টাভিত্তিক প্যাকেজ',
-      rates_lede: 'খোলা সকাল ৮:৩০ – সন্ধ্যা ৭:০০। গিয়ার ও বায়োফিলিক সেট অন্তর্ভুক্ত।',
+      rates_lede: 'গিয়ার ও বায়োফিলিক সেট অন্তর্ভুক্ত।',
       rate_hour: '/ ঘণ্টা',
       rate_4h: '/ ৪ ঘণ্টা',
       rate_6h: '/ ৬ ঘণ্টা',
@@ -426,7 +428,8 @@
       findus_lede:
         'বায়োফিলিক স্টুডিও চলে কর্মযোগ ভাতিকার ডাউনটাউন মল স্পেস থেকে (ইউনিওয়ার্ল্ড সিটি কমার্শিয়াল কমপ্লেক্স), নিউ টাউন, কলকাতা — পডকাস্ট সেশন ও মিটিংয়ের জন্য সহজ পার্কিং ও অতিথি প্রবেশ।',
       findus_address_label: 'স্টুডিও ঠিকানা',
-      findus_hours_label: 'সময়',
+      findus_hours_label: 'প্রাপ্যতা',
+      findus_hours_text: 'আসার আগে হোয়াটসঅ্যাপ বা ফোনে আপনার স্লট নিশ্চিত করুন।',
       findus_note:
         'ম্যাপে ডাউনটাউন মল দেখা যাবে। পৌঁছালে এফ-১২৭, প্রথম তলায় কর্মযোগ ভাতিকা / বায়োফিলিক স্টুডিও জিজ্ঞাসা করুন। পুরনো উপকরণে শপ নং ১২৭ থাকতে পারে — প্রয়োজনে অপারেশনস-এর সাথে প্রবেশপথ নিশ্চিত করুন।',
       faq_eyebrow: 'প্রশ্নোত্তর',
@@ -436,7 +439,7 @@
         'স্টুডিও রুম অ্যাক্সেসসহ বায়োফিলিক সেট ও মূল গিয়ার — কনডেন্সার মাইক, মিক্সার, অ্যাকোস্টিক ট্রিটমেন্ট, ওয়াই-ফাই, প্রেজেন্টেশন স্ক্রিন, প্রয়োজন অনুযায়ী ক্যামেরা ও লাইট। এনকোয়ারির সময় বিস্তারিত নিশ্চিত করুন।',
       faq_q2: 'খোলার সময় কী?',
       faq_a2:
-        'খোলা সকাল ৮:৩০ – সন্ধ্যা ৭:০০। উইকএন্ড ও লম্বা শুটের জন্য আগে তারিখ জানান।',
+        'হোয়াটসঅ্যাপ বা ফোনে বুক করার সময় স্টুডিও স্লট নিশ্চিত করা হয়। উইকএন্ড ও লম্বা শুটের জন্য আগে তারিখ জানান।',
       faq_q3: 'কীভাবে বুক করব?',
       faq_a3:
         'হোয়াটসঅ্যাপ +৯১ ৯১২৩৯ ৮৭৩৪৪, একই নম্বরে কল, ইমেইল connect@ky21c.org, অথবা নিচের এনকোয়ারি ফর্ম পূরণ করুন।',
@@ -453,7 +456,8 @@
       contact_title: 'আপনার স্লট সংরক্ষণ করুন',
       contact_lede:
         'ফ্রি কনসালটেশন বুক করুন — তারিখ, সময়কাল এবং আপনি কী তৈরি করবেন জানান।',
-      contact_hours_label: 'সময়:',
+      contact_hours_label: 'প্রাপ্যতা:',
+      contact_hours_text: 'হোয়াটসঅ্যাপ বা ফোনে আপনার স্লট নিশ্চিত করুন',
       contact_email_label: 'ইমেইল:',
       contact_address_label: 'ঠিকানা:',
       form_title: 'এনকোয়ারি ফর্ম পূরণ করুন',

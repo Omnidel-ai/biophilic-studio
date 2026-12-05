@@ -19,7 +19,7 @@ Google allows separate department profiles when the department is publicly facin
 | Check | Evidence needed on site | Result if missing |
 |---|---|---|
 | Customers received in person | Yes — studio receives guests | Pass (expected) |
-| Operates during published hours | 08:30–19:00 published | Confirm with Operations |
+| Operates during published hours | No hours published (unconfirmed) | Operations to confirm hours first |
 | Permanent signage of business name | Entrance photo | **Unknown** |
 | Independently identifiable name | “Biophilic Studio” on real-world materials | Confirm |
 | Distinct category from parent | Recording Studio vs parent categories | Confirm parent GBP category |
@@ -47,12 +47,12 @@ Google allows separate department profiles when the department is publicly facin
 | Phone | +91 91239 87344 — **only if owner confirms this is the correct GBP contact** (Operations / Panna Dhar). Do not publish a personal number without confirmation. |
 | Website | https://biophilic-studio.vercel.app/podcast-studio-new-town.html |
 | Appointment / booking link | https://biophilic-studio.vercel.app/podcast-studio-new-town.html |
-| Hours | Mon–Sun 08:30–19:00 (confirm holidays) |
+| Hours | NOT PUBLISHED — OPERATIONS CONFIRMATION REQUIRED — OPENING HOURS (leave GBP hours blank/unchanged until Ops confirms) |
 | Email (optional) | connect@ky21c.org |
 
 ### Business description (750-char safe draft)
 
-Biophilic Studio by karmyog Vātika is a nature-inspired podcast and content recording room at Downtown Mall (F-127, Block-C), New Town, Kolkata. Rent the studio for audio podcasts, video podcasts, interviews and creative meetings. Condenser mics, mixer, acoustic treatment, cameras, lights, Wi-Fi and living biophilic sets are included as confirmed at booking. Transparent packages from ₹1,000/hour. Open 8:30 AM–7:00 PM. Book on WhatsApp or call Operations.
+Biophilic Studio by karmyog Vātika is a nature-inspired podcast and content recording room at Downtown Mall (F-127, Block-C), New Town, Kolkata. Rent the studio for audio podcasts, video podcasts, interviews and creative meetings. Condenser mics, mixer, acoustic treatment, cameras, lights, Wi-Fi and living biophilic sets are included as confirmed at booking. Transparent packages from ₹1,000/hour. Book on WhatsApp or call Operations.
 
 ### Services to add
 
