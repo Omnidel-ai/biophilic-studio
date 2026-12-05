@@ -13,7 +13,7 @@
 | Phone | +91 91239 87344 |
 | Website | https://biophilic-studio.vercel.app/ |
 | Booking / appointment URL | https://biophilic-studio.vercel.app/podcast-studio-new-town |
-| Hours | 08:30–19:00 daily (confirm before publish) |
+| Hours | NOT PUBLISHED — OPERATIONS CONFIRMATION REQUIRED — OPENING HOURS |
 | Description | Biophilic Studio by karmyog Vātika is a nature-soaked podcast and content studio at Downtown Mall, New Town, Kolkata. Rent the room with condenser mics, mixer, cameras, lights and living sets from ₹1,000/hour. |
 
 ## Photos to upload

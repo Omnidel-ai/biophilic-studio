@@ -21,7 +21,7 @@
 - Transparent ₹1,000+ packages
 - Downtown Mall / New Town accessibility
 - Parent Vatika brand ecosystem
-- Published 8:30–19:00 studio hours (as already on Biophilic site)
+- (Superseded 2026-12-05: previously published 8:30–19:00 hours were REMOVED as unconfirmed)
 
 ## Blocked / owner actions (Maps & Local Pack)
 

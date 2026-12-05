@@ -83,7 +83,7 @@ Directory opportunity: https://www.bookmypodcaststudio.com/podcast-studios/kolka
 2. **Transparent block pricing** from ₹1,000/hour.
 3. **Downtown Mall accessibility** for guests/parking narrative (mall context).
 4. **Parent brand depth** — karmyog Vātika / New Town biophilic credentials (15 years story) without inventing podcast awards.
-5. **Weekend/daytime studio hours** published 8:30–19:00 (contrast DKS weekday-only if that remains true).
+5. ~~Weekend/daytime studio hours~~ — no hours are published until Operations confirms; do not claim a weekend advantage yet.
 6. **Dual use** — podcast + meetings + content + greenery upsell (ecosystem).
 
 ---
@@ -134,7 +134,7 @@ Sources re-fetched today: newtownpodcaststudio.com, dksstudio.in/podcast.html, B
 | Newtown Podcast Studio now runs tiered packages (Studio & Mic ₹1,200/2h; Podcast Pro ₹5–6k; End-to-End ₹9–10k; Full day ₹15k), a monthly creator plan (20–25% off, ≥4 sessions), and same-day extension discounts | NPS site | Their price is per 2-hour **session incl. editing options**; ours is a simple rental block (₹1,000/h). Position on **simplicity + biophilic set + weekend/daytime hours**, not on feature parity. Do **not** invent a monthly plan — owner decision |
 | NPS shows "5.0 Google rating · 21 reviews" and links Google Reviews, Instagram, Facebook | NPS site | The gap that matters most is still **Maps + reviews**, not on-page SEO |
 | NPS FAQ includes "Does sending an enquiry confirm my booking? No." and a GST notice | NPS site | Cheap trust win we already partly match ("taxes confirmed at booking"). Optional copy tweak for owner approval: "An enquiry is not a confirmed booking until Operations confirms availability." |
-| DKS Studio podcast page is thin: tagline, featured episodes, Mon–Fri 12:00–20:00, ANO 720 North Tower Astra Towers, +91 72782 08448; no rates | DKS site | Easy to out-inform with rates, FAQ, guide (already done). Weekend availability is a real contrast **if** our published 8:30–19:00 daily hours are confirmed true |
+| DKS Studio podcast page is thin: tagline, featured episodes, Mon–Fri 12:00–20:00, ANO 720 North Tower Astra Towers, +91 72782 08448; no rates | DKS site | Easy to out-inform with rates, FAQ, guide (already done). Weekend availability could be a contrast **only if** Operations confirms real hours (none published today) |
 | BookMyPodcastStudio Kolkata: 23 studios, 6 publish rates, only 2 in New Town; ranking is by Google rating (≥10 reviews) | BMPS | A listing without a rated Maps profile will rank low — sequence: GBP → reviews → directory |
 | No competitor page found targeting "podcast studio near Downtown Mall / Action Area III" | Manual review | Our landing already names Downtown Mall / Action Area III; keep as the single podcast landing (no doorway pages) |
 

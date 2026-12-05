@@ -10,7 +10,7 @@
 | Ads account + billing created by owner | ✗ |
 | GA4 ID live and `generate_lead` marked as key event (code ready, see `GA4_BOOKING_CONVERSION_REPORT.md`) | ✗ ID missing |
 | GBP verified (call / location assets) | ✗ |
-| Booking line answered during published hours **and hours confirmed by Operations** | ✗ hours 8:30–19:00 unconfirmed |
+| Booking line answered during hours **confirmed by Operations** | ✗ no confirmed hours |
 | Landing page passes technical checks | ✓ |
 
 ## Build-paused recipe (when the gates open)
@@ -19,7 +19,7 @@
 2. Ad groups / keyword themes exactly as in `GOOGLE_ADS_CAMPAIGN_PLAN.md` (phrase/exact only, shared negative list).
 3. Final URL: `https://biophilic-studio.vercel.app/podcast-studio-new-town` + `?utm_source=google&utm_medium=cpc&utm_campaign=c1_podcast_new_town`. UTMs are read by GA4 automatically; no code change.
 4. Conversions: import GA4 `generate_lead` (key event). **Do not** count page views or `cta_*` clicks.
-5. Headlines/descriptions: reuse the plan **except** anything quoting opening hours until confirmed (remove "Open 8:30 AM – 7:00 PM"). No claims of ratings, awards, equipment brands, or "best/#1".
+5. Headlines/descriptions: reuse the plan **except** anything quoting opening hours until confirmed. No claims of ratings, awards, equipment brands, or "best/#1".
 6. Review in the UI, leave **Paused**, and send the owner the screenshot of the campaign summary. Activation is the owner's explicit action.
 
 ## Measurement after activation (when/if)

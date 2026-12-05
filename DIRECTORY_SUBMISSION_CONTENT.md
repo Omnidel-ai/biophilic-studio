@@ -13,7 +13,7 @@ Phone: +91 91239 87344
 WhatsApp: https://wa.me/919123987344
 Email: connect@ky21c.org
 Website: https://biophilic-studio.vercel.app/podcast-studio-new-town.html
-Hours: 8:30 AM – 7:00 PM
+Hours: NOT PUBLISHED — OPERATIONS CONFIRMATION REQUIRED — OPENING HOURS
 Starting rate: ₹1,000 / hour
 ```
 
