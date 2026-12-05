@@ -32,3 +32,9 @@ Highest topical + NAP relevance: it sits directly beside the shared address, so 
 2. Optional second placement (not applied, to keep the PR minimal): Footer "Studios → Biophilic Studio podcast room" and a `/services` mention.
 3. After merge, verify `https://www.vatika.ai/` source contains the link, then mark tracker #7 COMPLETED.
 4. Reciprocal link already exists on the studio pages (parent brand → vatika.ai).
+
+---
+
+## Addendum — 2026-12-05 (final execution pass)
+
+PR #5 is now **MERGED** into `fix-nine-legal-nav` (`650d0cc`); PR #4 superseded and left unmerged; `master` untouched. **Not deployed / not live** — see `docs/PARENT_WEBSITE_LINK_RELEASE_REPORT.md` (live folder is dirty with undeployed `/pay` WIP; Vercel CLI not authorised).

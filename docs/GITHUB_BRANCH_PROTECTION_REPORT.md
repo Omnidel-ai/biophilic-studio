@@ -53,3 +53,12 @@ JSON
 ## Evidence the gate is useful today
 
 All four validators (`validate-seo` 29 checks, `review-assets`, `check-links` 92, `secret-scan`) run in CI; this pass's PR is itself the live proof that the check runs on every PR (see the PR's Checks tab).
+
+---
+
+## Addendum — 2026-12-05 (final execution pass)
+
+- CI check name re-verified from real runs on PR #6 and the `main` push: **`SEO, assets, links, secrets`** (runs `47502754985` PR, `47502808394` main — both success).
+- Permissions re-checked: `gh api repos/Omnidel-ai/biophilic-studio` → `admin:false`, `push:true`. `GET branches/main/protection` → 404; `GET rulesets` → `[]` (no rule exists). Cannot configure → **OWNER ACTION (repo admin)**.
+- No harmless test PR was opened for protection: with no rule in place it would prove nothing. PR #6 was itself a real change that went PR → CI green → merge.
+- Until a rule exists, the discipline is procedural (feature branch + PR + green CI before merge), as followed for #1–#6.

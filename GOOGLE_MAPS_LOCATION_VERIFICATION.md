@@ -35,3 +35,9 @@ Website maps links currently use **mall-level / address-query** destinations —
 ## Deliverable after owner visit
 
 Fill `STUDIO_LOCATION_VERIFICATION_REPORT.md` with photos dates, confirmed pin status, and Place ID.
+
+---
+
+## Addendum — 2026-12-05 (final execution pass)
+
+Status unchanged: **no Place ID recorded** (no verified GBP, no entrance photo). Site `geo` remains the OSM Downtown Mall centroid. Hours are not asserted anywhere on the site or in schema (see `docs/OPERATIONS_CONFIRMATION_OPENING_HOURS.md`).

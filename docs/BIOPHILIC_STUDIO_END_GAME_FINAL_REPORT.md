@@ -2,6 +2,57 @@
 
 **Date:** 2026-12-05 · **Scope:** SEO / Maps / booking growth, phases 0–15 · **Rules honoured:** feature branches + PRs only, no force push, no secrets, no fake Place IDs/reviews/listings/ranks, no paid spend, no duplicate GBP, no DNS change, no Ads activation, no third-party accounts created.
 
+
+## FINAL EXECUTION PASS — 2026-12-05 (supersedes the status tables below where they differ)
+
+### Four dashboards
+
+| 🟢 COMPLETED | 🟡 IN PROGRESS / PARTIAL | 👤 OWNER / OPS ACTION | ⛔ BLOCKED (evidence) |
+|---|---|---|---|
+| Phase 1 audit reconciled (live prod = `dpl_4h3ZFZ…` @ `5815827`, rollbacks verified READY) · **Phase 2: unverified 08:30–19:00 hours removed from site + JSON-LD + config + docs; CI now blocks their return; PR #6 merged; prod `dpl_Dtb27…` READY and smoke-tested on 5 URLs** · CI check name verified · parent PR #4 correctly *not* merged, PR #5 merged · competitor/citation/Ads-draft/scorecard docs current | Parent backlink: merged in git, **not live** · GA4 code live but inert · all Google reports written with real status | **Ops:** supply opening hours (`docs/OPERATIONS_CONFIRMATION_OPENING_HOURS.md`) · **Owner:** link Vercel↔GitHub · branch protection · GBP Option A + entrance photos → Place ID · GSC property + file/meta · GA4 `G-…` ID · BookMyPodcastStudio registration (confirm mailbox domain) · approved MP4s · parent deploy (`docs/PARENT_WEBSITE_LINK_RELEASE_REPORT.md`) | GitHub admin (`admin:false`) → protection · Vercel CLI "Not authorized" + no MCP link op → Git link/auto-deploy · no Google session → GBP/GSC/GA4/Maps · Place ID (no verified GBP) · parent click-test (link not live) · videos (none exist) |
+
+### Git / PR / deploy ledger (this pass)
+
+| Item | Value |
+|---|---|
+| Hours-removal PR | https://github.com/Omnidel-ai/biophilic-studio/pull/6 — MERGED · feature `a995bbc` · merge **`59e2cbf70fe8bd3e5f1606abcde4fbc638e64c21`** · CI PR run `47502754985`, main run `47502808394` (check **`SEO, assets, links, secrets`**, success) |
+| Production deploy | **`dpl_Dtb27PrLSj2t7VSdQRMXDvje6MSk`** — READY, `aliasError:null`, `biophilic-studio.vercel.app` aliased, git meta `main@59e2cbf` (via `create_deployment` gitSource, existing project; user-approved). Manual deploy — **not** Git auto-deploy |
+| Rollback targets (verified READY) | `dpl_4h3ZFZfnyb5sYSQjG9WJqstq8F19` (`5815827`, prior prod, has the unconfirmed hours) · `dpl_4GW5166VM1YUM8dziZPXB1Bvu77S` · `dpl_2ARkFvd25JQTbGUMn6zMgPzejzeF` |
+| Parent | karmyog-vatika PR #5 MERGED → `650d0cc3cace724fa31aa422f21b5cb8b1b0aafa` on `fix-nine-legal-nav`; PR #4 left open (commented superseded); `master` untouched; **no parent deploy** |
+| Docs PR | `docs/final-execution-pass` (this file) |
+
+### Smoke evidence (post-deploy, 2026-12-05)
+
+| URL | Status | Unconfirmed hours | `OpeningHours` schema | tel 919123987344 | F-127 | `main.js?v=20261205g` |
+|---|---|---|---|---|---|---|
+| `/` | 200 | none | none | ✔ | ✔ | ✔ |
+| `/podcast-studio-new-town` | 200 | none | none | ✔ | ✔ | ✔ |
+| `/guides/prepare-first-podcast-recording` | 200 | none | none | ✔ | ✔ | ✔ |
+| `/sitemap.xml`, `/robots.txt` | 200 | n/a | n/a | n/a | n/a | n/a |
+| `/js/main.js?v=20261205g` | 200 | none (EN+BN) | — | — | — | `generate_lead` present |
+| `/js/business-config.js` | 200 | none | — | — | — | `ga4MeasurementId: ''` |
+
+Validators on the merged tree: `validate-seo` 32/32 (3 new no-hours checks) · `check-links` 92/92 · `secret-scan` clean · `review-assets` clean.
+
+### Phase outcomes in this pass
+
+| Phase | Outcome |
+|---|---|
+| 1 Audit | ✅ — prod/rollbacks/CI/parent/Vercel-link reconciled against live APIs |
+| 2 Hours | ✅ merged + deployed + verified — tracker `docs/OPERATIONS_CONFIRMATION_OPENING_HOURS.md` (**OPERATIONS CONFIRMATION REQUIRED — OPENING HOURS**) |
+| 3 Vercel↔GitHub | ⛔👤 re-tested: PR #6 got no Vercel check; merge did not auto-deploy; no link op available; CLI unauthorised |
+| 4 Branch protection | ⛔👤 `admin:false`; rulesets `[]`; check name verified |
+| 5 Parent PR #5 | 🟡 merged; deploy ⛔ — live folder is dirty with undeployed `/pay` WIP; deploying git lineage would delete `/pay`; CLI not logged in |
+| 6 GBP / Maps | 👤 Option A; nothing changed; no phone/hours/Place ID — `docs/GOOGLE_BUSINESS_PROFILE_EXECUTION_REPORT.md` |
+| 7 GSC | ⛔👤 not signed in (verified) — nothing claimed indexed |
+| 8 GA4 | ⛔👤 no ID; code ready, inert |
+| 9 BookMyPodcastStudio | 👤 `docs/BOOKMYPODCASTSTUDIO_SUBMISSION_REPORT.md`; mailbox domain (ky21c.org vs ky21.org) unverified |
+| 10 MP4s | ⛔👤 re-searched Downloads/Desktop/Videos/Documents/repos: no studio footage (only two unrelated Telegram MP4s) |
+| 11–16 | ✅ docs current; Ads remain DRAFT/paused/₹0; scorecards AWAITING DATA; no fake reviews/IDs |
+| 17 Separate PRs | ✅ code PR #6 separate from docs PR |
+
+---
+
 ## Dashboard
 
 | Status | Items |
