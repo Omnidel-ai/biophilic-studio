@@ -35,3 +35,19 @@ Status key: COMPLETED · PARTIAL · OWNER ACTION REQUIRED · BLOCKED · N/A
 5. Merge `karmyog-vatika` PR #4.
 6. GSC property + sitemap; send GA4 `G-…` ID.
 7. Provide approved studio videos; approve/decline Ads budget.
+
+---
+
+## End-game pass — 2026-12-05 PM (supersedes conflicting rows above)
+
+Full detail: `docs/BIOPHILIC_STUDIO_END_GAME_FINAL_REPORT.md` · audit: `docs/END_GAME_INITIAL_AUDIT.md`.
+
+| Item | Result |
+|---|---|
+| Production deploy | **COMPLETED** — `dpl_4h3ZFZfnyb5sYSQjG9WJqstq8F19` READY, alias `biophilic-studio.vercel.app`, from `main@581582752975` (PR #4 merge) after green CI. Rollback: `dpl_4GW5166VM1YUM8dziZPXB1Bvu77S`, then `dpl_2ARkFvd25JQTbGUMn6zMgPzejzeF` |
+| Vercel ↔ GitHub link | OWNER ACTION (re-verified; CLI is a different Vercel account; MCP cannot link) |
+| Branch protection | OWNER ACTION (404; check = `SEO, assets, links, secrets`) |
+| Parent link | **CORRECTED** — PR #4 held (live vatika.ai is not built from `master`); PR #5 opened on the live lineage |
+| GA4 | Code READY (`generate_lead`, consent-aware, inert); ID = OWNER |
+| Meta/title | FIXED — home title de-duplicated, descriptions trimmed |
+| Acceptance | `/`, `/podcast-studio-new-town`, guide, sitemap, robots all 200 on the new deployment |
