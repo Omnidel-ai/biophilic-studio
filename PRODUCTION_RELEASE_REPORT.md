@@ -42,3 +42,15 @@
 ## Remaining owner actions
 
 GBP verification, exact Place ID, BookMyPodcastStudio submission, parent link on vatika.ai (separate repo), GSC, GA4 — see `LOCAL_SEO_OWNER_ACTION_TRACKER.md`.
+---
+
+## Release 2 — 2026-12-05 PM
+
+| Item | Value |
+|---|---|
+| PR | https://github.com/Omnidel-ai/biophilic-studio/pull/4 — MERGED |
+| Merge commit | `581582752975e0cdd03191e258a4f321b4397d07` (feature `f9d7e3e`) |
+| CI | PR run `47501572001` pass · `main` push run `47501625142` pass |
+| Production deploy | `dpl_4h3ZFZfnyb5sYSQjG9WJqstq8F19` — READY — aliases incl. `biophilic-studio.vercel.app`, `aliasError: null` |
+| Rollback | `dpl_4GW5166VM1YUM8dziZPXB1Bvu77S` → `dpl_2ARkFvd25JQTbGUMn6zMgPzejzeF` |
+| Smoke | 5/5 URLs 200; new title/description live; `main.js?v=20261205f` served; no analytics loaded (ID empty) |
